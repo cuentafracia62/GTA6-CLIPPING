@@ -2556,5 +2556,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-how-long-fans-waited-for-gta-6-the-full-timeline",
+    "fecha": "2026-11-28T16:33:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "How long fans waited for GTA 6: the full timeline",
+    "tema_clave": "How long fans waited for GTA 6: the full timeline",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: The Entire Timeline Revealed #Timeline #ReleaseDate #Shorts",
+    "estructura": "three_things",
+    "estilo": "postal_retro",
+    "duracion": 50.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
