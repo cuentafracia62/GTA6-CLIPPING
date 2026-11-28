@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-11-28 16:33 UTC*
+*Actualizado: 2026-11-28 20:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 51 | 22 | 2 | 53 | $0.00 |
+| 0 | 2 205 | 52 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-28 | short | GTA 6 Shatters Streaming Records in Week One #Livestreaming #Twitch #Shorts | error_subida | — |
 | 2026-11-28 | short | GTA 6: The Entire Timeline Revealed #Timeline #ReleaseDate #Shorts | error_subida | — |
 | 2026-11-28 | short | GTA 6 Location: Will Rockstar Ever Leave America? #RockstarGames #Eurogamer #Shorts | error_subida | — |
 | 2026-11-27 | short | GTA 6 First Week Sales Hit Estimated 53 Million Copies #Sales #Record #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-23 | short | [GTA 6 Glitch: 60‑fps Moment Reaffirms 30‑fps Cap #GTA6 #Rockstar #Shorts](https://youtu.be/p6RXG7UVVag) | publicado | 19 |
 | 2026-11-23 | short | [GTA 6: Darts & Bowling Cut – Here’s Why #GTA6 #GrandTheftAuto #Shorts](https://youtu.be/rPfnGnQWBjw) | publicado | 122 |
 | 2026-11-23 | short | GTA 6: The Real Florida Behind Leonida #GTA6 #Florida #Shorts | retenido_calidad | — |
-| 2026-11-23 | short | [GTA 6 launches, review bombs hit Zelda and more today #GTA6 #MetaCritic #Shorts](https://youtu.be/-N_74mcjTZU) | publicado | 91 |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-11-28T20:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T16:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T13:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T09:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 877 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 867 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-11-27T20:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-27T16:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-27T13:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-27T09:46 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 748 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 747 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`

@@ -2598,5 +2598,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-grand-theft-auto-6-breaks-all-time-livestreaming-r",
+    "fecha": "2026-11-28T20:42:10+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Grand Theft Auto 6 breaks all-time livestreaming records with over 420 million hours watched in its first week.",
+    "tema_clave": "gta6-streaming-record",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Shatters Streaming Records in Week One #Livestreaming #Twitch #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 47.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record",
+      "https://www.dexerto.com/gta/gta-6-shatters-streaming-records-with-420m-hours-watched-as-burntpeanut-ishowspeed-dominate-3431545/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
