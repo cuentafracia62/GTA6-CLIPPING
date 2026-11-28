@@ -2649,5 +2649,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-28-short-rockstar-games-developers-explain-that-gta-6-s-lon",
+    "fecha": "2026-11-28T23:27:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games developers explain that GTA 6's long development was partly due to taking months to realistically animate characters carrying items.",
+    "tema_clave": "gta6-hands-full-animation-dev-delay",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Why GTA 6 Animations Took So Long #Animation #RockstarGames #Shorts",
+    "estructura": "question",
+    "estilo": "postal_retro",
+    "duracion": 46.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

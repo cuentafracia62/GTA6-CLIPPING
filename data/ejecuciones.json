@@ -1151,5 +1151,22 @@
     "fin": "2026-11-28T20:42:11+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
+  },
+  {
+    "id": "20261128-231206-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-11-28T23:12:06+00:00",
+    "estado": "ok",
+    "fin": "2026-11-28T23:12:06+00:00"
+  },
+  {
+    "id": "20261128-231206-short",
+    "tipo": "short",
+    "inicio": "2026-11-28T23:12:06+00:00",
+    "estado": "error",
+    "tema": "Rockstar Games developers explain that GTA 6's long development was partly due to taking months to realistically animate characters carrying items.",
+    "fin": "2026-11-28T23:27:46+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
   }
 ]
