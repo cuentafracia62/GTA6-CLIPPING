@@ -2699,5 +2699,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-29-short-gta-5-voice-actor-ned-luke-defends-gta-6-and-femal",
+    "fecha": "2026-11-29T14:13:29+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 5 voice actor Ned Luke defends GTA 6 and female protagonist Lucia against online claims that the game went 'woke'.",
+    "tema_clave": "ned-luke-defends-lucia-woke-claims",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Ned Luke Defends Lucia #NedLuke #Lucia #Shorts",
+    "estructura": "fact_check",
+    "estilo": "noche_miami",
+    "duracion": 37.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-5s-michael-actor-hits-back-at-claim-gta-6-went-woke-with-lucia-3431651/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

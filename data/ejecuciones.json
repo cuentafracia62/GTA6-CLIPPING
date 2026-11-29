@@ -1197,5 +1197,22 @@
     "fin": "2026-11-29T09:25:30+00:00",
     "error": "RuntimeError: Ninguna IA pudo responder: gemini: 865 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 722 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85)",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 364, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/ia.py\", line 253, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 865 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 722 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85)\n"
+  },
+  {
+    "id": "20261129-133649-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-11-29T13:36:49+00:00",
+    "estado": "ok",
+    "fin": "2026-11-29T13:36:49+00:00"
+  },
+  {
+    "id": "20261129-133649-short",
+    "tipo": "short",
+    "inicio": "2026-11-29T13:36:49+00:00",
+    "estado": "error",
+    "tema": "GTA 5 voice actor Ned Luke defends GTA 6 and female protagonist Lucia against online claims that the game went 'woke'.",
+    "fin": "2026-11-29T14:13:30+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
   }
 ]
