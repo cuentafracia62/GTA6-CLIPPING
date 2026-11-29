@@ -2834,5 +2834,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-29-short-the-original-grand-theft-auto-1997-where-it-all-be",
+    "fecha": "2026-11-29T23:27:14+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The original Grand Theft Auto (1997): where it all began",
+    "tema_clave": "The original Grand Theft Auto (1997): where it all began",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Roots: The 1997 Game That Started It All #RetroGaming #GamingHistory #Shorts",
+    "estructura": "three_things",
+    "estilo": "postal_retro",
+    "duracion": 52.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

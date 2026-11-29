@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-11-29 20:38 UTC*
+*Actualizado: 2026-11-29 23:27 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 56 | 22 | 2 | 59 | $0.00 |
+| 0 | 2 205 | 57 | 22 | 2 | 60 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-29 | short | GTA 6 Roots: The 1997 Game That Started It All #RetroGaming #GamingHistory #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Vice City vs 2002: What Changed? #ViceCity #Leonida #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Rewrote All Vehicle Physics: Rumor or Fact? #Physics #Driving #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6: Ned Luke Defends Lucia #NedLuke #Lucia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-24 | short | Rockstar Eyes Red Dead for Screen #GTA6 #RedDeadRedemption #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | GTA 6: Rockstar shuts down Project Leonida’s Discord #GTA6 #RockstarGames #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | GTA 6 Shatters PlayStation Records, 39M Players #GTA6 #Gaming #Shorts | retenido_calidad | — |
-| 2026-11-24 | short | [GTA 6 sparks Cyberpunk 2 dev dread, but it’s just a joke #GTA6 #Cyberpunk2 #Shorts](https://youtu.be/yWHJuYtdtuQ) | publicado | 64 |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-11-29T23:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T20:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T20:21 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'err`
 - 2026-11-29T16:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -63,4 +64,3 @@
 - 2026-11-29T07:08 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T23:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T20:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-28T16:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
