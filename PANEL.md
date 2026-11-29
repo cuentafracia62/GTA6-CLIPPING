@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-11-29 14:13 UTC*
+*Actualizado: 2026-11-29 16:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 54 | 22 | 2 | 56 | $0.00 |
+| 0 | 2 205 | 55 | 22 | 2 | 57 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-29 | short | GTA 6 Rewrote All Vehicle Physics: Rumor or Fact? #Physics #Driving #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6: Ned Luke Defends Lucia #NedLuke #Lucia #Shorts | error_subida | — |
 | 2026-11-28 | short | Why GTA 6 Animations Took So Long #Animation #RockstarGames #Shorts | error_subida | — |
 | 2026-11-28 | short | GTA 6 Shatters Streaming Records in Week One #Livestreaming #Twitch #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-24 | short | GTA 6 Shatters PlayStation Records, 39M Players #GTA6 #Gaming #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | [GTA 6 sparks Cyberpunk 2 dev dread, but it’s just a joke #GTA6 #Cyberpunk2 #Shorts](https://youtu.be/yWHJuYtdtuQ) | publicado | 64 |
 | 2026-11-24 | short | GTA 6: 39 M PLAYERS on PS5 – the biggest launch ever #GTA6 #Rockstar #Shorts | retenido_calidad | — |
-| 2026-11-23 | short | [GTA 6 Glitch: 60‑fps Moment Reaffirms 30‑fps Cap #GTA6 #Rockstar #Shorts](https://youtu.be/p6RXG7UVVag) | publicado | 19 |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-11-29T16:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T13:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T09:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 865 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 722 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85)`
 - 2026-11-29T09:12 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 929 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 932 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-11-28T16:22 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T13:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-28T09:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 877 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 867 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
-- 2026-11-28T09:12 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 896 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 825 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`

@@ -2749,5 +2749,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-29-short-rockstar-completely-rewrote-the-vehicle-simulation",
+    "fecha": "2026-11-29T16:33:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar completely rewrote the vehicle simulation engine for every vehicle type in GTA 6 to deliver higher fidelity physics and handling.",
+    "tema_clave": "gta-6-vehicle-simulation-rewritten",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Rewrote All Vehicle Physics: Rumor or Fact? #Physics #Driving #Shorts",
+    "estructura": "question",
+    "estilo": "grafico_limpio",
+    "duracion": 56.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
