@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-11-30 15:06 UTC*
+*Actualizado: 2026-11-30 17:45 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 58 | 22 | 2 | 65 | $0.00 |
+| 0 | 2 205 | 59 | 22 | 2 | 64 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-11-30 | short | GTA 6: The Record GTA V Set #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
 | 2026-11-30 | short | GTA 6’s Soundtrack Just Made Billboard History #Soundtrack #Billboard200 #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Roots: The 1997 Game That Started It All #RetroGaming #GamingHistory #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Vice City vs 2002: What Changed? #ViceCity #Leonida #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-24 | short | GTA 6: The Delay Timeline Explained #GTA6 #Rockstar #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | GTA 6: Why Vice City Became a Fan Favorite #ViceCity #GrandTheftAuto #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | Rockstar Eyes Red Dead for Screen #GTA6 #RedDeadRedemption #Shorts | retenido_calidad | — |
-| 2026-11-24 | short | GTA 6: Rockstar shuts down Project Leonida’s Discord #GTA6 #RockstarGames #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,8 @@
 
 ## Errores recientes
 
+- 2026-11-30T17:32 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
+- 2026-11-30T17:29 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-11-30T14:52 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-30T14:43 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-11-30T13:59 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -62,5 +64,3 @@
 - 2026-11-30T09:47 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 600 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85) | gemini: 859 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
 - 2026-11-30T07:34 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-11-29T23:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-29T20:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-11-29T20:21 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'err`
