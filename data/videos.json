@@ -2971,5 +2971,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-11-30-short-bloomberg-reports-rockstar-is-already-working-on-s",
+    "fecha": "2026-11-30T20:34:00+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Bloomberg reports Rockstar is already working on 'sideways expansion' DLC and faster post-launch updates for GTA 6",
+    "tema_clave": "gta-6-dlc-expansions-reported",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Could Get More Content, Faster #GTA6DLC #RockstarGames #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 51.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+      "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
