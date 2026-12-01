@@ -3022,5 +3022,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-gta-6-reportedly-accounted-for-40-of-all-playtime-",
+    "fecha": "2026-12-01T15:00:23+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 reportedly accounted for 40% of all playtime on PS5 and Xbox Series X/S during its launch week.",
+    "tema_clave": "gta-6-dominating-console-playtime",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Launch Week Grabbed 40% of All Console Playtime #Piscatella #ConsoleStats #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 51.3,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-slurped-up-40-percent-of-all-play-time-on-ps5-and-xbox-series-x-for-the-week-it-came-out-analyst-says-and-not-just-in-the-us/",
+      "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
