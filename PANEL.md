@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-01 21:47 UTC*
+*Actualizado: 2026-12-01 22:25 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 61 | 22 | 2 | 70 | $0.00 |
+| 0 | 2 205 | 62 | 22 | 2 | 71 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-01 | short | GTA 6’s Map Was Built for the Long Term #Leonida #MapUpdates #Shorts | error_subida | — |
 | 2026-12-01 | short | GTA 6 Launch Week Grabbed 40% of All Console Playtime #Piscatella #ConsoleStats #Shorts | error_subida | — |
 | 2026-11-30 | short | GTA 6 Could Get More Content, Faster #GTA6DLC #RockstarGames #Shorts | error_subida | — |
 | 2026-11-30 | short | GTA 6: The Record GTA V Set #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
@@ -39,7 +40,6 @@
 | 2026-11-24 | short | GTA 6 Patch Fixes Lockout Bug on PS5 & Xbox #GTA6 #Rockstar #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | GTA 6: Rockstar Removes Project Leonida Discord #GTA6 #LeakedCode #Shorts | retenido_calidad | — |
 | 2026-11-24 | short | [GTA 6 owes everything to a 23-person team #DMADesign #LibertyCity #Shorts](https://youtu.be/kFfy-dGxIxw) | publicado | 72 |
-| 2026-11-24 | short | GTA 6: The Delay Timeline Explained #GTA6 #Rockstar #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-01T22:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T21:46 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-01T21:43 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-01T18:33 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest feature | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
@@ -63,4 +64,3 @@
 - 2026-12-01T14:39 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-01T11:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED. {'err`
 - 2026-12-01T10:55 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Po | gemini: 503 UNAVAILABLE. {'error': {'`
-- 2026-12-01T08:27 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`

@@ -3074,5 +3074,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-01-short-rockstar-games-confirms-gta-6-s-map-was-designed-f",
+    "fecha": "2026-12-01T22:25:25+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games confirms GTA 6's map was designed for long-term expansion and future content updates.",
+    "tema_clave": "gta6-map-future-expansions",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6’s Map Was Built for the Long Term #Leonida #MapUpdates #Shorts",
+    "estructura": "before_after",
+    "estilo": "neon_atardecer",
+    "duracion": 60.8,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6s-casinos-cant-be-entered-as-theyre-already-planning-updates-3432178/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
