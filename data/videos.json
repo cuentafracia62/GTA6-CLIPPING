@@ -3125,5 +3125,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-02-short-red-dead-redemption-2-breaks-its-all-time-peak-con",
+    "fecha": "2026-12-02T00:13:23+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Red Dead Redemption 2 breaks its all-time peak concurrent player record on Steam as PC players turn to it amidst GTA 6 console exclusivity.",
+    "tema_clave": "rdr2-steam-player-record-gta6-fomo",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 FOMO? Red Dead 2 Breaks Steam Record #RedDeadRedemption2 #RDR2 #Shorts",
+    "estructura": "question",
+    "estilo": "noche_miami",
+    "duracion": 56.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
+      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "https://www.dexerto.com/gaming/red-dead-redemption-2-pc-hits-highest-player-count-ever-as-fans-wait-for-gta-6-port-3432087/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
