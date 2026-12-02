@@ -3279,5 +3279,58 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-02-short-gta-6-becomes-the-best-selling-physical-game-of-20",
+    "fecha": "2026-12-02T22:31:52+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 becomes the best-selling physical game of 2026 in the US despite containing only a digital download code instead of a disc.",
+    "tema_clave": "gta6-bestselling-physical-code-in-box",
+    "categoria": "noticia",
+    "interes_fuentes": 4,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Best-Selling Physical Game Without a Disc? #Circana #MatPiscatella #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 63.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/",
+      "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
+      "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+      "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

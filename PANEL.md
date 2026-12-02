@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-02 21:49 UTC*
+*Actualizado: 2026-12-02 22:31 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 65 | 22 | 2 | 73 | $0.00 |
+| 0 | 2 205 | 66 | 22 | 2 | 74 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-02 | short | GTA 6 Best-Selling Physical Game Without a Disc? #Circana #MatPiscatella #Shorts | error_subida | — |
 | 2026-12-02 | short | GTA V Made $1 Billion in 3 Days. Can GTA 6 Beat It? #GTA5Launch #SalesRecords #Shorts | retenido_calidad | — |
 | 2026-12-02 | short | GTA Lead Writer Returns With New Open-World Game #DanHouser #AbsurdVentures #Shorts | error_subida | — |
 | 2026-12-02 | short | GTA 6 FOMO? Red Dead 2 Breaks Steam Record #RedDeadRedemption2 #RDR2 #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-25 | short | [GTA 6 Voice Actor Responds to Sudden Viral Fame #LexieShoaibi #Mandy #Shorts](https://youtu.be/9QMGLl1uCks) | en_revision | 0 |
 | 2026-11-25 | largo | [GTA 6 Driving and Playstyles: Max Verstappen's 40-Hour Vice City Session](https://youtu.be/CnEpCuEvaCs) | en_revision | 0 |
 | 2026-11-25 | short | GTA 6: How Take‑Two Built the Empire Behind Your Freeways #TakeTwo #Rockstar #Shorts | retenido_calidad | — |
-| 2026-11-25 | short | GTA 6 patch fixes major progression bug, but some issues linger #GTA6 #Rockstar #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-02T22:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-02T21:36 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-02T21:30 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-02T18:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -63,4 +64,3 @@
 - 2026-12-02T15:41 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-02T14:59 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 429 RESOURCE_EXHAUSTED.`
 - 2026-12-02T14:50 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'`
-- 2026-12-02T11:17 · largo · `RuntimeError: No encontré fuentes para el tema atemporal 'Why Vice City became a fan favorite'`
