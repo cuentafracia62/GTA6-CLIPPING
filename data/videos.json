@@ -3177,5 +3177,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-02-short-rockstar-games-co-founder-and-former-gta-lead-writ",
+    "fecha": "2026-12-02T18:32:46+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games co-founder and former GTA lead writer Dan Houser announces a new AAA open-world satirical action-adventure game.",
+    "tema_clave": "dan-houser-new-open-world-game",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA Lead Writer Returns With New Open-World Game #DanHouser #AbsurdVentures #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 38.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/rockstar-games-co-founder-and-former-gta-head-writer-dan-houser-signs-deal-for-aaa-open-world-satirical-action-adventure",
+      "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650",
+      "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
