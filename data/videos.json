@@ -3229,5 +3229,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-02-short-gta-v-s-launch-records-and-what-gta-6-has-to-beat",
+    "fecha": "2026-12-02T21:49:50+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "GTA V's launch records, and what GTA 6 has to beat",
+    "tema_clave": "GTA V's launch records, and what GTA 6 has to beat",
+    "categoria": "industria",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA V Made $1 Billion in 3 Days. Can GTA 6 Beat It? #GTA5Launch #SalesRecords #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 52.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
