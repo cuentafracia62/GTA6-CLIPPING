@@ -3382,5 +3382,39 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-03-short-how-long-fans-waited-for-gta-6-the-full-timeline",
+    "fecha": "2026-12-03T16:14:08+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "How long fans waited for GTA 6: the full timeline",
+    "tema_clave": "How long fans waited for GTA 6: the full timeline",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: The Long Wait, Date by Date #GTA6 #GTAVI #Shorts",
+    "estructura": "three_things",
+    "estilo": "postal_retro",
+    "duracion": 63.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
