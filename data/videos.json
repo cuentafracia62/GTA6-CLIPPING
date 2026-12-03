@@ -3416,5 +3416,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-03-short-rockstar-leadership-revealed-gta-6-was-originally-",
+    "fecha": "2026-12-03T22:27:05+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar leadership revealed GTA 6 was originally planned to have three protagonists like GTA 5, but pivoted to Jason and Lucia to focus on a central love story dynamic.",
+    "tema_clave": "gta-6-three-protagonists-pivot",
+    "categoria": "noticia",
+    "interes_fuentes": 4,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: Rockstar Confirms Scrapped 3rd Protagonist #GTA6 #GTAVI #Shorts",
+    "estructura": "before_after",
+    "estilo": "postal_retro",
+    "duracion": 46.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591/",
+      "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/",
+      "https://kotaku.com/gta-6-lead-says-the-games-love-story-is-the-most-subversive-thing-we-could-do-2001003372",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
