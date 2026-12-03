@@ -3332,5 +3332,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-03-short-leaked-details-reveal-rockstar-games-spent-an-esti",
+    "fecha": "2026-12-03T00:38:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Leaked details reveal Rockstar Games spent an estimated $16 million on licensing music for GTA 6's soundtrack.",
+    "tema_clave": "gta6-music-licensing-cost",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6’s soundtrack licensing could top $16 million #MusicLicensing #SoundtrackCost #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 55.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
