@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-04 14:01 UTC*
+*Actualizado: 2026-12-04 16:40 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 72 | 22 | 2 | 79 | $0.00 |
+| 0 | 2 205 | 73 | 22 | 2 | 79 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-04 | short | GTA 6 vs GTA 5: Can It Beat the Records? #GTA5 #SalesRecords #Shorts | error_subida | — |
 | 2026-12-04 | short | GTA 6 PC Release Accidentally Confirmed by Take-Two #TakeTwo #PCPort #Shorts | error_subida | — |
 | 2026-12-04 | largo | GTA 6 Reveal Impact: The Unprecedented Path to Launch | error_subida | — |
 | 2026-12-04 | short | San Andreas: Why It Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-27 | short | GTA 6 Studio Devs Vote Down Union Deal #RockstarGames #UnionVote #Shorts | error_subida | — |
 | 2026-11-27 | short | GTA 6: Why Vice City Became a Legend #PlayStation2 #RockstarGames #Shorts | error_subida | — |
 | 2026-11-26 | short | [GTA 6: Did GTA Online Rewrite Its Destiny? #GTAOnline #RockstarGames #Shorts](https://youtu.be/cbJ06vlOwE0) | programado | — |
-| 2026-11-26 | short | [GTA 6 Parent Company Take-Two: The $41B Empire #TakeTwo #RockstarGames #Shorts](https://youtu.be/YISoB57yOoI) | programado | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-04T16:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-04T13:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-04T10:11 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 669 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85) | gemini: 673 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85)`
 - 2026-12-04T09:36 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -63,4 +64,3 @@
 - 2026-12-03T22:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-03T21:46 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-03T21:42 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-03T18:32 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`

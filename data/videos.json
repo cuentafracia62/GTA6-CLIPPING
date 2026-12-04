@@ -3605,5 +3605,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-gta-v-s-launch-records-and-what-gta-6-has-to-beat",
+    "fecha": "2026-12-04T16:40:53+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA V's launch records, and what GTA 6 has to beat",
+    "tema_clave": "GTA V's launch records, and what GTA 6 has to beat",
+    "categoria": "industria",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 vs GTA 5: Can It Beat the Records? #GTA5 #SalesRecords #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "postal_retro",
+    "duracion": 47.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
