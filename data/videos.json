@@ -3512,5 +3512,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-largo-gta-6-s-record-breaking-trailers",
+    "fecha": "2026-12-04T10:06:45+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "GTA 6's record-breaking trailers",
+    "tema_clave": "GTA 6's record-breaking trailers",
+    "categoria": "marketing",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Reveal Impact: The Unprecedented Path to Launch",
+    "estructura": null,
+    "estilo": "postal_retro",
+    "duracion": 449.8,
+    "escenas": 45,
+    "clips_reales": 26,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
