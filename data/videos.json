@@ -3470,5 +3470,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-rockstar-employees-reportedly-feared-their-post-la",
+    "fecha": "2026-12-04T00:28:14+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar employees reportedly feared their post-launch GTA 6 bonuses would be jeopardized if they voted to recognize a union.",
+    "tema_clave": "rockstar-union-vote-bonus-fears",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Bonuses and Rockstar’s Union Vote #RockstarUnion #GTA6Bonuses #Shorts",
+    "estructura": "before_after",
+    "estilo": "neon_atardecer",
+    "duracion": 78.7,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
