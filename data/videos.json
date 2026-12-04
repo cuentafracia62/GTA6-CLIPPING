@@ -3647,5 +3647,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-04-short-the-game-awards-2026-will-feature-a-special-live-m",
+    "fecha": "2026-12-04T20:38:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Game Awards 2026 will feature a special live musical performance from GTA 6's acclaimed soundtrack.",
+    "tema_clave": "gta-6-live-music-game-awards-2026",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Music Live at The Game Awards #Soundtrack #GameAwards #Shorts",
+    "estructura": "fact_check",
+    "estilo": "neon_atardecer",
+    "duracion": 49.6,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+      "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
