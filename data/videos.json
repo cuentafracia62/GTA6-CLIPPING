@@ -3835,5 +3835,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-emmy-winning-actor-stephen-root-revealed-he-record",
+    "fecha": "2026-12-05T20:27:34+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Emmy-winning actor Stephen Root revealed he recorded 15,000 lines of ADR dialogue for his role as Brian in GTA 6.",
+    "tema_clave": "stephen-root-15000-lines-brian-gta6",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Actor Recorded 15,000 Voice Lines #StephenRoot #BrianHeder #Shorts",
+    "estructura": "fact_check",
+    "estilo": "noche_miami",
+    "duracion": 58.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+      "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
