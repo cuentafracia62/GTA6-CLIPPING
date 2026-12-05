@@ -3886,5 +3886,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-gta-6-players-discover-a-highly-detailed-out-of-bo",
+    "fecha": "2026-12-05T23:18:14+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 players discover a highly detailed out-of-bounds map in the zombie minigame that strongly resembles Liberty City, fueling DLC speculation",
+    "tema_clave": "gta-6-zombie-minigame-liberty-city-map",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Hidden Liberty City Map Discovered? #LibertyCity #Speclizer #Shorts",
+    "estructura": "three_things",
+    "estilo": "neon_atardecer",
+    "duracion": 54.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

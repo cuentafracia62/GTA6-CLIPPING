@@ -2083,5 +2083,22 @@
     "fin": "2026-12-05T20:27:34+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
+  },
+  {
+    "id": "20261205-231043-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-05T23:10:43+00:00",
+    "estado": "ok",
+    "fin": "2026-12-05T23:10:43+00:00"
+  },
+  {
+    "id": "20261205-231043-short",
+    "tipo": "short",
+    "inicio": "2026-12-05T23:10:43+00:00",
+    "estado": "error",
+    "tema": "GTA 6 players discover a highly detailed out-of-bounds map in the zombie minigame that strongly resembles Liberty City, fueling DLC speculation",
+    "fin": "2026-12-05T23:18:14+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
   }
 ]
