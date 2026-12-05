@@ -3784,5 +3784,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-rockstar-games-partners-with-the-national-library-",
+    "fecha": "2026-12-05T16:32:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games partners with the National Library of France to archive and preserve development materials from GTA 6 in an unprecedented move.",
+    "tema_clave": "gta-6-national-library-france-archive",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Files Preserved in France's National Library #Preservation #RockstarGames #Shorts",
+    "estructura": "fact_check",
+    "estilo": "neon_atardecer",
+    "duracion": 47.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+      "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
