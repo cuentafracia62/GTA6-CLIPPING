@@ -3741,5 +3741,48 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-05-short-vice-city-through-the-years-1986-to-leonida",
+    "fecha": "2026-12-05T13:51:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Vice City through the years: 1986 to Leonida",
+    "tema_clave": "Vice City through the years: 1986 to Leonida",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: Vice City Evolution from 1986 to Leonida #Leonida #ViceCityHistory #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "grafico_limpio",
+    "duracion": 43.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City",
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
