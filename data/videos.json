@@ -4082,5 +4082,63 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-fans-turn-gta-6-into-a-fashion-and-styling-experie",
+    "fecha": "2026-12-06T23:25:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Fans turn GTA 6 into a fashion and styling experience using the community outfit-sharing site GTAFits",
+    "tema_clave": "gta-6-gtafits-fashion-website",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Fashion Has a Fan-Built Home #GTAFits #GTA6Fashion #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 63.2,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://kotaku.com/fans-are-playing-gta-6-like-a-dress-up-game-thanks-to-a-new-website-2001002738"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-06 20:30 UTC*
+*Actualizado: 2026-12-06 23:25 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 82 | 22 | 2 | 76 | $0.00 |
+| 0 | 2 205 | 83 | 22 | 2 | 76 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-06 | short | GTA 6 Fashion Has a Fan-Built Home #GTAFits #GTA6Fashion #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6 Map vs Real Florida: How Accurately Was It Built? #Leonida #MapComparison #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6 Realism: Where Rockstar Draws the Line #RobNelson #Realism #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6: Pop Star Carly Rae Jepsen Becomes Gamer Over Soundtrack Hit #CarlyRaeJepsen #RunAwayWithMe | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-29 | short | GTA 6 Vice City vs 2002: What Changed? #ViceCity #Leonida #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Rewrote All Vehicle Physics: Rumor or Fact? #Physics #Driving #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6: Ned Luke Defends Lucia #NedLuke #Lucia #Shorts | error_subida | — |
-| 2026-11-28 | short | Why GTA 6 Animations Took So Long #Animation #RockstarGames #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-06T23:13 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-06T20:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-06T16:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-06T13:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -63,4 +64,3 @@
 - 2026-12-05T16:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-05T13:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-05T09:22 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 754 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85) | gemini: 799 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`
-- 2026-12-05T09:15 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 695 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 652 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
