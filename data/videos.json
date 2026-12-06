@@ -3937,5 +3937,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-pop-singer-carly-rae-jepsen-shares-gameplay-of-gta",
+    "fecha": "2026-12-06T13:50:47+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Pop singer Carly Rae Jepsen shares gameplay of GTA 6 after her 2015 single returns to charts due to its in-game placement",
+    "tema_clave": "carly-rae-jepsen-plays-gta6",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: Pop Star Carly Rae Jepsen Becomes Gamer Over Soundtrack Hit #CarlyRaeJepsen #RunAwayWithMe",
+    "estructura": "why_it_matters",
+    "estilo": "neon_atardecer",
+    "duracion": 47.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
+      "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+      "https://kotaku.com/grand-theft-auto-6-gta-6-carly-rae-jepsen-run-away-with-me-video-playthrough-2001004238"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
