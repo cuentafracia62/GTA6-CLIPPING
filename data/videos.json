@@ -4039,5 +4039,48 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-06-short-the-real-florida-behind-leonida",
+    "fecha": "2026-12-06T20:30:13+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The real Florida behind Leonida",
+    "tema_clave": "The real Florida behind Leonida",
+    "categoria": "mundo",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Map vs Real Florida: How Accurately Was It Built? #Leonida #MapComparison #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "grafico_limpio",
+    "duracion": 53.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "https://en.wikipedia.org/wiki/Miami"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
