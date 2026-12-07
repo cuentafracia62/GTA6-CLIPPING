@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-07 16:46 UTC*
+*Actualizado: 2026-12-07 21:02 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 85 | 22 | 2 | 74 | $0.00 |
+| 0 | 2 205 | 86 | 22 | 2 | 72 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-07 | short | GTA 6 Budget: Did Rockstar Have Unlimited Money? #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6 Snow Weather Found in Game Files? Modder Rumor #Snow #Weather #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6: How Two Delays Led to History #GTA6Delay #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6 Fashion Has a Fan-Built Home #GTAFits #GTA6Fashion #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-11-30 | short | GTA 6: The Record GTA V Set #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
 | 2026-11-30 | short | GTA 6’s Soundtrack Just Made Billboard History #Soundtrack #Billboard200 #Shorts | error_subida | — |
 | 2026-11-29 | short | GTA 6 Roots: The 1997 Game That Started It All #RetroGaming #GamingHistory #Shorts | error_subida | — |
-| 2026-11-29 | short | GTA 6 Vice City vs 2002: What Changed? #ViceCity #Leonida #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-07T20:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T16:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T13:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T09:52 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 780 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 845 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-06T20:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-06T16:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-06T13:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-12-06T07:08 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
