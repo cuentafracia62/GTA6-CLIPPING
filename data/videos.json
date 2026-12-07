@@ -4283,5 +4283,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-rockstar-developers-explain-that-gta-6-s-aggressiv",
+    "fecha": "2026-12-07T23:42:51+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar developers explain that GTA 6's aggressive NPCs are designed as a satirical reflection of modern society, utilizing systems evolved from Red Dead Redemption 2.",
+    "tema_clave": "gta6-npc-aggression-rockstar",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Why Are the NPCs So Angry? #NPCs #RobNelson #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 52.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

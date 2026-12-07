@@ -2236,5 +2236,22 @@
     "fin": "2026-12-07T21:02:03+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
+  },
+  {
+    "id": "20261207-232901-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-07T23:29:01+00:00",
+    "estado": "ok",
+    "fin": "2026-12-07T23:29:01+00:00"
+  },
+  {
+    "id": "20261207-232901-short",
+    "tipo": "short",
+    "inicio": "2026-12-07T23:29:01+00:00",
+    "estado": "error",
+    "tema": "Rockstar developers explain that GTA 6's aggressive NPCs are designed as a satirical reflection of modern society, utilizing systems evolved from Red Dead Redemption 2.",
+    "fin": "2026-12-07T23:42:52+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})\n"
   }
 ]
