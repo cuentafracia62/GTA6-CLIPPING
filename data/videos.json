@@ -4182,5 +4182,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-07-short-modders-say-snow-weather-is-present-in-gta-6s-game",
+    "fecha": "2026-12-07T16:46:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Modders say snow weather is present in GTA 6’s game files, prompting speculation about how it could appear in Leonida.",
+    "tema_clave": "gta6-snow-weather",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "rumor",
+    "titulo_yt": "GTA 6 Snow Weather Found in Game Files? Modder Rumor #Snow #Weather #Shorts",
+    "estructura": "question",
+    "estilo": "grafico_limpio",
+    "duracion": 48.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-snow-weather-found-in-game-files-as-modder-reveals-what-it-looks-like-3434403/",
+      "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
