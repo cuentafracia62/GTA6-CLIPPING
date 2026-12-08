@@ -4387,5 +4387,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-a-developer-creates-a-viral-gta-6-themed-mission-a",
+    "fecha": "2026-12-08T16:51:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A developer creates a viral GTA 6-themed mission app to motivate partners to complete real-life household chores.",
+    "tema_clave": "gta-6-irl-chore-mission-app",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 43.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/girlfriend-creates-gta-6-style-chore-app-to-send-boyfriends-on-real-life-missions-3434781/",
+      "https://kotaku.com/spite-coding-girlfriend-makes-mission-app-to-get-gta-6-obsessed-boyfriends-to-do-chores-irl-2001005661",
+      "https://www.gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

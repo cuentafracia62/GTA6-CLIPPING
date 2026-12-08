@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-08 14:04 UTC*
+*Actualizado: 2026-12-08 16:51 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 88 | 22 | 2 | 70 | $0.00 |
+| 0 | 2 205 | 89 | 22 | 2 | 70 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-08 | short | GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Patch Fixes Game-Breaking Autosave Bugs #Autosave #GTAPatch #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6: Why Are the NPCs So Angry? #NPCs #RobNelson #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6 Budget: Did Rockstar Have Unlimited Money? #RobNelson #GamesRadar #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-01 | short | GTA 6’s Map Was Built for the Long Term #Leonida #MapUpdates #Shorts | error_subida | — |
 | 2026-12-01 | short | GTA 6 Launch Week Grabbed 40% of All Console Playtime #Piscatella #ConsoleStats #Shorts | error_subida | — |
 | 2026-11-30 | short | GTA 6 Could Get More Content, Faster #GTA6DLC #RockstarGames #Shorts | error_subida | — |
-| 2026-11-30 | short | GTA 6: The Record GTA V Set #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-08T16:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T13:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T09:44 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 778 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 864 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-08T09:36 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 926 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 28 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`
@@ -63,4 +64,3 @@
 - 2026-12-07T16:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T13:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T09:52 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 780 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 845 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
-- 2026-12-07T09:46 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 778 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 945 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
