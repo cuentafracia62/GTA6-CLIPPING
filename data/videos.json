@@ -4490,5 +4490,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-gta-6-leads-the-longlist-for-the-2027-bafta-games-",
+    "fecha": "2026-12-08T23:34:07+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 leads the longlist for the 2027 BAFTA Games Awards with 12 nominations.",
+    "tema_clave": "gta-6-bafta-nominations",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Leads BAFTA Awards Longlist With 12 Nods #BAFTA #BAFTA2027 #Shorts",
+    "estructura": "three_things",
+    "estilo": "neon_atardecer",
+    "duracion": 44.2,
+    "escenas": 6,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

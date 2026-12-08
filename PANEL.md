@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-08 20:31 UTC*
+*Actualizado: 2026-12-08 23:34 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 90 | 22 | 2 | 67 | $0.00 |
+| 0 | 2 205 | 91 | 22 | 2 | 65 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-08 | short | GTA 6 Leads BAFTA Awards Longlist With 12 Nods #BAFTA #BAFTA2027 #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Without a Console: Cloud Play Confirmed #Samsung #XboxCloud #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Patch Fixes Game-Breaking Autosave Bugs #Autosave #GTAPatch #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-02 | short | GTA Lead Writer Returns With New Open-World Game #DanHouser #AbsurdVentures #Shorts | error_subida | — |
 | 2026-12-02 | short | GTA 6 FOMO? Red Dead 2 Breaks Steam Record #RedDeadRedemption2 #RDR2 #Shorts | error_subida | — |
 | 2026-12-01 | short | GTA 6’s Map Was Built for the Long Term #Leonida #MapUpdates #Shorts | error_subida | — |
-| 2026-12-01 | short | GTA 6 Launch Week Grabbed 40% of All Console Playtime #Piscatella #ConsoleStats #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-08T23:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T20:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T16:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T13:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
@@ -63,4 +64,3 @@
 - 2026-12-07T23:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T20:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-07T16:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-12-07T13:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
