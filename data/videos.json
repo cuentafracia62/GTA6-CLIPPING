@@ -4439,5 +4439,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-xbox-and-samsung-make-gta-6-playable-via-cloud-str",
+    "fecha": "2026-12-08T20:31:41+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Xbox and Samsung make GTA 6 playable via cloud streaming on Smart TVs without requiring a console.",
+    "tema_clave": "gta-6-samsung-xbox-cloud-streaming",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Without a Console: Cloud Play Confirmed #Samsung #XboxCloud #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 43.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+      "https://www.dexerto.com/gta/xbox-makes-gta-6-playable-without-a-console-or-game-pass-subscription-3435074/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
