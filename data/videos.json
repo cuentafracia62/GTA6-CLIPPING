@@ -4333,5 +4333,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-08-short-rockstar-games-releases-a-major-new-gta-6-patch-ad",
+    "fecha": "2026-12-08T14:04:57+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games releases a major new GTA 6 patch addressing autosave bugs and mission progression blockers.",
+    "tema_clave": "gta6-patch-autosave-fixes",
+    "categoria": "noticia",
+    "interes_fuentes": 5,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Patch Fixes Game-Breaking Autosave Bugs #Autosave #GTAPatch #Shorts",
+    "estructura": "fact_check",
+    "estilo": "grafico_limpio",
+    "duracion": 42.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+      "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155",
+      "https://www.gamesradar.com/games/grand-theft-auto/new-gta-6-update-fixes-progression-blockers-but-it-remains-to-be-seen-if-rockstar-is-leaving-a-popular-money-making-exploit-alone/",
+      "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/",
+      "https://www.polygon.com/gta-6-grand-theft-auto-autosave-bug-dec-8-patch/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
