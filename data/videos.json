@@ -4632,5 +4632,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-reports-suggest-gta-6-online-may-not-launch-until-",
+    "fecha": "2026-12-09T20:52:11+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Reports suggest GTA 6 Online may not launch until summer 2027 or later, marking a much longer wait than previous Rockstar multiplayer rollouts.",
+    "tema_clave": "gta-6-online-summer-2027-delay",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Online Delayed Until Summer 2027? #GTAOnline #Kotaku #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 48.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+      "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
