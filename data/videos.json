@@ -4590,5 +4590,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-san-andreas-why-it-still-matters",
+    "fecha": "2026-12-09T17:15:49+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "San Andreas: why it still matters",
+    "tema_clave": "San Andreas: why it still matters",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Ancestor: Why San Andreas Still Matters Today #SanAndreas #RockstarGames #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "grafico_limpio",
+    "duracion": 46.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
