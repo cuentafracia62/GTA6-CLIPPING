@@ -4540,5 +4540,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-rockstar-developers-reveal-in-a-new-interview-that",
+    "fecha": "2026-12-09T14:33:37+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar developers reveal in a new interview that they intentionally omitted popular real-world memes during GTA 6's long development to ensure the game's satirical narrative remains timeless.",
+    "tema_clave": "gta-6-memes-omitted-timeless",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Satire: Why Rockstar Skipped Viral Memes #Satire #RobNelson #Shorts",
+    "estructura": "question",
+    "estilo": "postal_retro",
+    "duracion": 44.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/rockstar-deliberately-left-6-7-memes-out-of-gta-6-to-keep-the-game-timeless-3435005/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

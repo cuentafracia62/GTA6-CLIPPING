@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-09 10:32 UTC*
+*Actualizado: 2026-12-09 14:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 91 | 22 | 2 | 66 | $0.00 |
+| 0 | 2 205 | 92 | 22 | 2 | 65 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-09 | short | GTA 6 Satire: Why Rockstar Skipped Viral Memes #Satire #RobNelson #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Leads BAFTA Awards Longlist With 12 Nods #BAFTA #BAFTA2027 #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Without a Console: Cloud Play Confirmed #Samsung #XboxCloud #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-02 | short | GTA V Made $1 Billion in 3 Days. Can GTA 6 Beat It? #GTA5Launch #SalesRecords #Shorts | retenido_calidad | — |
 | 2026-12-02 | short | GTA Lead Writer Returns With New Open-World Game #DanHouser #AbsurdVentures #Shorts | error_subida | — |
 | 2026-12-02 | short | GTA 6 FOMO? Red Dead 2 Breaks Steam Record #RedDeadRedemption2 #RDR2 #Shorts | error_subida | — |
-| 2026-12-01 | short | GTA 6’s Map Was Built for the Long Term #Leonida #MapUpdates #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-09T14:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T10:26 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 765 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85) | gemini: 899 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85)`
 - 2026-12-09T10:13 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 626 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 854 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`
 - 2026-12-09T07:46 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-08T13:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T09:44 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 778 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 864 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-08T09:36 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 926 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 28 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`
-- 2026-12-08T07:17 · estadisticas · `RefreshError: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`

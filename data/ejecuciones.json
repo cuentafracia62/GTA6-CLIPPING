@@ -2351,5 +2351,22 @@
     "fin": "2026-12-09T10:32:53+00:00",
     "error": "RuntimeError: Ninguna IA pudo responder: gemini: 765 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85) | gemini: 899 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85)",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 364, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/ia.py\", line 253, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 765 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85) | gemini: 899 palabras (esperaba 950-2100) | pollinations: 11 escenas (esperaba 32-85)\n"
+  },
+  {
+    "id": "20261209-142406-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-09T14:24:06+00:00",
+    "estado": "ok",
+    "fin": "2026-12-09T14:24:06+00:00"
+  },
+  {
+    "id": "20261209-142406-short",
+    "tipo": "short",
+    "inicio": "2026-12-09T14:24:06+00:00",
+    "estado": "error",
+    "tema": "Rockstar developers reveal in a new interview that they intentionally omitted popular real-world memes during GTA 6's long development to ensure the game's satirical narrative remains timeless.",
+    "fin": "2026-12-09T14:33:38+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
