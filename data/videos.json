@@ -4684,5 +4684,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-09-short-mysterious-steamdb-test-app-listings-spark-and-sub",
+    "fecha": "2026-12-09T23:40:02+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Mysterious SteamDB test app listings spark and subsequently debunk rumors of a GTA 6 PC announcement ahead of The Game Awards",
+    "tema_clave": "gta-6-steamdb-pc-rumor-debunked",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 PC Steam Listing Rumor Debunked #SteamDB #PCGaming #Shorts",
+    "estructura": "three_things",
+    "estilo": "postal_retro",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

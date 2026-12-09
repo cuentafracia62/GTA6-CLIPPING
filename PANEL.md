@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-09 20:52 UTC*
+*Actualizado: 2026-12-09 23:40 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 94 | 22 | 2 | 60 | $0.00 |
+| 0 | 2 205 | 95 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-09 | short | GTA 6 PC Steam Listing Rumor Debunked #SteamDB #PCGaming #Shorts | error_subida | — |
 | 2026-12-09 | short | GTA 6 Online Delayed Until Summer 2027? #GTAOnline #Kotaku #Shorts | error_subida | — |
 | 2026-12-09 | short | GTA 6 Ancestor: Why San Andreas Still Matters Today #SanAndreas #RockstarGames #Shorts | error_subida | — |
 | 2026-12-09 | short | GTA 6 Satire: Why Rockstar Skipped Viral Memes #Satire #RobNelson #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-03 | short | GTA 6: The Long Wait, Date by Date #GTA6 #GTAVI #Shorts | retenido_calidad | — |
 | 2026-12-03 | short | GTA 6’s soundtrack licensing could top $16 million #MusicLicensing #SoundtrackCost #Shorts | error_subida | — |
 | 2026-12-02 | short | GTA 6 Best-Selling Physical Game Without a Disc? #Circana #MatPiscatella #Shorts | error_subida | — |
-| 2026-12-02 | short | GTA V Made $1 Billion in 3 Days. Can GTA 6 Beat It? #GTA5Launch #SalesRecords #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-09T23:34 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T20:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T17:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-09T14:24 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-08T23:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T20:25 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
 - 2026-12-08T16:40 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
-- 2026-12-08T13:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})`
