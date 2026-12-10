@@ -4887,5 +4887,58 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-10-short-reports-say-gta-6-online-may-not-launch-until-summ",
+    "fecha": "2026-12-10T23:55:35+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "Reports say GTA 6 Online may not launch until summer 2027 at the earliest.",
+    "tema_clave": "gta6-online-launch-delay",
+    "categoria": "noticia",
+    "interes_fuentes": 4,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Online May Not Arrive Until Summer 2027 #GTA6Online #Summer2027 #Shorts",
+    "estructura": "three_things",
+    "estilo": "noche_miami",
+    "duracion": 77.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+      "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
