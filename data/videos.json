@@ -4777,5 +4777,64 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-10-short-gta-6-reportedly-sold-60-million-copies-in-its-fir",
+    "fecha": "2026-12-10T21:02:54+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "GTA 6 reportedly sold 60 million copies in its first 21 days, according to Alinea Analytics.",
+    "tema_clave": "gta6-60m-sales-report",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 reportedly sold 60 million copies in 21 days #AlineaAnalytics #GTA6Sales #Shorts",
+    "estructura": "fact_check",
+    "estilo": "noche_miami",
+    "duracion": 55.3,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/",
+      "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

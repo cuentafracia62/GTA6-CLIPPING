@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-10 18:16 UTC*
+*Actualizado: 2026-12-10 21:06 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 96 | 22 | 2 | 58 | $0.00 |
+| 0 | 2 205 | 97 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-10 | short | GTA 6 reportedly sold 60 million copies in 21 days #AlineaAnalytics #GTA6Sales #Shorts | retenido_calidad | — |
 | 2026-12-10 | short | GTA 6 Has One Huge Record to Beat #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
 | 2026-12-09 | short | GTA 6 PC Steam Listing Rumor Debunked #SteamDB #PCGaming #Shorts | error_subida | — |
 | 2026-12-09 | short | GTA 6 Online Delayed Until Summer 2027? #GTAOnline #Kotaku #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-04 | short | San Andreas: Why It Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
 | 2026-12-03 | short | GTA 6: Rockstar Confirms Scrapped 3rd Protagonist #GTA6 #GTAVI #Shorts | error_subida | — |
 | 2026-12-03 | short | GTA 6: The Long Wait, Date by Date #GTA6 #GTAVI #Shorts | retenido_calidad | — |
-| 2026-12-03 | short | GTA 6’s soundtrack licensing could top $16 million #MusicLicensing #SoundtrackCost #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,8 @@
 
 ## Errores recientes
 
+- 2026-12-10T21:04 · short · `GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script combines two separate early-story revelations with a major unsupported claim: the sources do not say Lucia and Jason have a child named Tomas, or that Rockstar considered making him Lucia’s`
+- 2026-12-10T20:51 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-10T18:13 · short · `RuntimeError: Ninguna IA pudo responder: gemini: None | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages`
 - 2026-12-10T18:00 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-10T17:11 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: 'list' object has no attribute 'get' | gemini: None | pollinations: 'list' object has no attribute 'get'`
@@ -62,5 +64,3 @@
 - 2026-12-10T15:17 · short · `RuntimeError: Ninguna IA pudo responder: gemini: None | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages`
 - 2026-12-10T14:32 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-10T14:26 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-10T10:31 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 30 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} |`
-- 2026-12-10T10:21 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 819 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE`
