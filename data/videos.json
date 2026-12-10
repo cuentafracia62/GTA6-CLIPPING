@@ -4735,5 +4735,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-10-short-gta-v-s-launch-records-and-what-gta-6-has-to-beat",
+    "fecha": "2026-12-10T18:11:17+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "GTA V's launch records, and what GTA 6 has to beat",
+    "tema_clave": "GTA V's launch records, and what GTA 6 has to beat",
+    "categoria": "industria",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Has One Huge Record to Beat #GTAVLaunch #SalesRecord #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 49.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
