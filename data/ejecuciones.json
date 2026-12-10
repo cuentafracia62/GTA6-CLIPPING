@@ -2583,5 +2583,22 @@
     "fin": "2026-12-10T21:06:18+00:00",
     "error": "GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script combines two separate early-story revelations with a major unsupported claim: the sources do not say Lucia and Jason have a child named Tomas, or that Rockstar considered making him Lucia’s",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 309, in guion_short\n    g = _revisar(g, art, \"45-second YouTube Short\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 209, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de las fuentes: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script combines two separate early-story revelations with a major unsupported claim: the sources do not say Lucia and Jason have a child named Tomas, or that Rockstar considered making him Lucia’s\n"
+  },
+  {
+    "id": "20261210-215419-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-10T21:54:19+00:00",
+    "estado": "ok",
+    "fin": "2026-12-10T21:54:19+00:00"
+  },
+  {
+    "id": "20261210-215419-short",
+    "tipo": "short",
+    "inicio": "2026-12-10T21:54:19+00:00",
+    "estado": "error",
+    "tema": "The Game Awards 2026 kicks off tonight with GTA 6 poised to dominate awards and reveal showcases.",
+    "fin": "2026-12-10T22:02:37+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]

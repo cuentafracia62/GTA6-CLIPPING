@@ -4836,5 +4836,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-10-short-the-game-awards-2026-kicks-off-tonight-with-gta-6-",
+    "fecha": "2026-12-10T22:02:36+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Game Awards 2026 kicks off tonight with GTA 6 poised to dominate awards and reveal showcases.",
+    "tema_clave": "tga-2026-gta6-live",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 at Game Awards 2026: Total Sweep Tonight? #GameAwards #TGA2026 #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 39.8,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+      "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
