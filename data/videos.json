@@ -5158,5 +5158,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-kerry-king-agreed-to-host-a-gta-6-radio-station-on",
+    "fecha": "2026-12-11T20:52:56+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Kerry King agreed to host a GTA 6 radio station only after being granted the authority to ban bands he disliked from the tracklist",
+    "tema_clave": "kerry-king-radio-station-rejected-bands",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "How Kerry King Vetoed Rockstar's GTA 6 Playlist #KerryKing #Slayer #Shorts",
+    "estructura": "before_after",
+    "estilo": "postal_retro",
+    "duracion": 41.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-radio-host-rejected-songs-for-his-station-because-he-actually-hates-the-bands-3435587/",
+      "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
