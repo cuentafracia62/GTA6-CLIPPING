@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-11 20:52 UTC*
+*Actualizado: 2026-12-11 23:39 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 104 | 22 | 2 | 58 | $0.00 |
+| 0 | 2 205 | 105 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | GTA 6 Ending Spoiled at The Game Awards? #TheGameAwards #Spoilers #Shorts | error_subida | — |
 | 2026-12-11 | short | How Kerry King Vetoed Rockstar's GTA 6 Playlist #KerryKing #Slayer #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Dominates The Game Awards with 10 Historic Wins #TheGameAwards #GOTY #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Star Wins Big and Calls Out AI #ManniLPerez #Lucia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-05 | short | GTA 6 Actor Recorded 15,000 Voice Lines #StephenRoot #BrianHeder #Shorts | error_subida | — |
 | 2026-12-05 | short | GTA 6 Files Preserved in France's National Library #Preservation #RockstarGames #Shorts | error_subida | — |
 | 2026-12-05 | short | GTA 6: Vice City Evolution from 1986 to Leonida #Leonida #ViceCityHistory #Shorts | error_subida | — |
-| 2026-12-04 | short | GTA 6: How Real Florida Built Leonida #Leonida #Florida #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-11T23:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T20:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T17:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T14:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-11T00:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T00:37 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-10T23:57 · short · `RuntimeError: Ninguna IA pudo responder: gemini: None | pollinations: Pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Po | gemini: None | pollinations: Pollinations 503: {"status":503,"success":false,"error":{"code":"SERVICE_UNAVAILABLE","message":"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a `
-- 2026-12-10T23:45 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
