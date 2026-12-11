@@ -4940,5 +4940,118 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-multiple-outlets-report-that-gta-6-online-may-not-",
+    "fecha": "2026-12-11T00:49:17+00:00",
+    "formato": "short",
+    "estado": "retenido_calidad",
+    "tema": "Multiple outlets report that GTA 6 Online may not launch until summer 2027 at the earliest.",
+    "tema_clave": "gta6-online-launch-timing",
+    "categoria": "noticia",
+    "interes_fuentes": 4,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Online: Summer 2027 at the Earliest? #GTA6Online #OnlineMode #Shorts",
+    "estructura": "fact_check",
+    "estilo": "neon_atardecer",
+    "duracion": 60.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/",
+      "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
+      "https://www.eurogamer.net/gta-6-online-summer-2027",
+      "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-the-game-awards-2026-winners-are-announced-with-gt",
+    "fecha": "2026-12-11T00:59:58+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Game Awards 2026 winners are announced, with GTA 6 taking home multiple major awards",
+    "tema_clave": "tga-2026-winners-gta6",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "confirmed",
+    "titulo_yt": "Can GTA 6 Sweep The Game Awards 2026? #TheGameAwards #GameAwards2026 #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 46.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.polygon.com/the-game-awards-2026-all-winners/",
+      "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
+      "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
