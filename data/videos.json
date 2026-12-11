@@ -5104,5 +5104,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-grand-theft-auto-6-becomes-the-most-awarded-title-",
+    "fecha": "2026-12-11T17:15:58+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Grand Theft Auto 6 becomes the most awarded title in The Game Awards history, taking home eight trophies including Game of the Year.",
+    "tema_clave": "gta-6-tga-historic-sweep-record",
+    "categoria": "noticia",
+    "interes_fuentes": 5,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Dominates The Game Awards with 10 Historic Wins #TheGameAwards #GOTY #Shorts",
+    "estructura": "question",
+    "estilo": "grafico_limpio",
+    "duracion": 65.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
+      "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
+      "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+      "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

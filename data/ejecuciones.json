@@ -2706,5 +2706,22 @@
     "fin": "2026-12-11T14:24:28+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261211-170030-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-11T17:00:30+00:00",
+    "estado": "ok",
+    "fin": "2026-12-11T17:00:30+00:00"
+  },
+  {
+    "id": "20261211-170030-short",
+    "tipo": "short",
+    "inicio": "2026-12-11T17:00:30+00:00",
+    "estado": "error",
+    "tema": "Grand Theft Auto 6 becomes the most awarded title in The Game Awards history, taking home eight trophies including Game of the Year.",
+    "fin": "2026-12-11T17:15:59+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
