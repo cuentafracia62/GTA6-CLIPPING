@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-11 10:22 UTC*
+*Actualizado: 2026-12-11 14:24 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 101 | 22 | 2 | 58 | $0.00 |
+| 0 | 2 205 | 102 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-11 | short | GTA 6 Star Wins Big and Calls Out AI #ManniLPerez #Lucia #Shorts | error_subida | — |
 | 2026-12-11 | short | Can GTA 6 Sweep The Game Awards 2026? #TheGameAwards #GameAwards2026 #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Online: Summer 2027 at the Earliest? #GTA6Online #OnlineMode #Shorts | retenido_calidad | — |
 | 2026-12-10 | short | GTA 6 Online May Not Arrive Until Summer 2027 #GTA6Online #Summer2027 #Shorts | retenido_calidad | — |
@@ -39,7 +40,6 @@
 | 2026-12-04 | short | GTA 6: How Real Florida Built Leonida #Leonida #Florida #Shorts | error_subida | — |
 | 2026-12-04 | short | GTA 6 Music Live at The Game Awards #Soundtrack #GameAwards #Shorts | error_subida | — |
 | 2026-12-04 | short | GTA 6 vs GTA 5: Can It Beat the Records? #GTA5 #SalesRecords #Shorts | error_subida | — |
-| 2026-12-04 | short | GTA 6 PC Release Accidentally Confirmed by Take-Two #TakeTwo #PCPort #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-11T14:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T10:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
 - 2026-12-11T10:04 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 670 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE`
 - 2026-12-11T07:47 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-10T23:45 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`
 - 2026-12-10T21:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-10T21:04 · short · `GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script combines two separate early-story revelations with a major unsupported claim: the sources do not say Lucia and Jason have a child named Tomas, or that Rockstar considered making him Lucia’s`
-- 2026-12-10T20:51 · short · `RuntimeError: Guion escrito solo por el respaldo gratuito (Pollinations): no se publica. Configura ANTHROPIC_API_KEY o GEMINI_API_KEY (ver GUIA.md).`

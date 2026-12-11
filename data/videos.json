@@ -5053,5 +5053,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-11-short-lucia-actor-manni-l-perez-wins-best-performance-at",
+    "fecha": "2026-12-11T14:24:28+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Lucia actor Manni L. Perez wins Best Performance at The Game Awards 2026, using her acceptance speech to champion human artists over AI",
+    "tema_clave": "manni-l-perez-tga-speech-ai",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Star Wins Big and Calls Out AI #ManniLPerez #Lucia #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 45.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
+      "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
