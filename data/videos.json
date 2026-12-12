@@ -5360,5 +5360,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-comedian-bobby-lee-revealed-he-received-relatively",
+    "fecha": "2026-12-12T20:49:27+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Comedian Bobby Lee revealed he received relatively low compensation for his voice role in GTA 6 despite the game's massive financial success.",
+    "tema_clave": "bobby-lee-gta6-pay",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Why Bobby Lee Got Paid Almost Nothing for GTA 6 #BobbyLee #VoiceActing #Shorts",
+    "estructura": "before_after",
+    "estilo": "neon_atardecer",
+    "duracion": 40.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/comedian-bobby-lee-reveals-he-didnt-get-paid-very-much-for-his-gta-6-role-3435620/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
