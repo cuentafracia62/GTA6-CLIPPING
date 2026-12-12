@@ -5309,5 +5309,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-grand-theft-auto-6-surpasses-the-all-time-the-game",
+    "fecha": "2026-12-12T16:57:41+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Grand Theft Auto 6 surpasses the all-time The Game Awards record across ceremonies, though not all wins occurred in a single night.",
+    "tema_clave": "gta-6-overall-record-game-awards",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Sets Game Awards Record Across Years #GameAwards #GOTY #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "postal_retro",
+    "duracion": 52.4,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
+      "https://www.dexerto.com/gta/gta-6-beats-clair-obsurs-record-at-the-game-awards-but-theres-a-catch-3435993/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

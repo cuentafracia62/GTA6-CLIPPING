@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-12 14:04 UTC*
+*Actualizado: 2026-12-12 16:57 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 106 | 22 | 2 | 58 | $0.00 |
+| 0 | 2 205 | 107 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | GTA 6 Sets Game Awards Record Across Years #GameAwards #GOTY #Shorts | error_subida | — |
 | 2026-12-12 | short | GTA 6: Lucia Almost Had a Different Chapter 2 #RobNelson #Lucia #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Ending Spoiled at The Game Awards? #TheGameAwards #Spoilers #Shorts | error_subida | — |
 | 2026-12-11 | short | How Kerry King Vetoed Rockstar's GTA 6 Playlist #KerryKing #Slayer #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-06 | short | GTA 6: Pop Star Carly Rae Jepsen Becomes Gamer Over Soundtrack Hit #CarlyRaeJepsen #RunAwayWithMe | error_subida | — |
 | 2026-12-05 | short | GTA 6: Hidden Liberty City Map Discovered? #LibertyCity #Speclizer #Shorts | error_subida | — |
 | 2026-12-05 | short | GTA 6 Actor Recorded 15,000 Voice Lines #StephenRoot #BrianHeder #Shorts | error_subida | — |
-| 2026-12-05 | short | GTA 6 Files Preserved in France's National Library #Preservation #RockstarGames #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-12T16:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T09:53 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 727 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 876 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-12T09:45 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 910 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 894 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-11T17:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T14:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T10:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: None | pollinations: Po`
-- 2026-12-11T10:04 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 670 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE`
