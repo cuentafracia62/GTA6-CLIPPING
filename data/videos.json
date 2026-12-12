@@ -5259,5 +5259,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-rockstar-games-executive-rob-nelson-revealed-that-",
+    "fecha": "2026-12-12T14:04:44+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games executive Rob Nelson revealed that Lucia's storyline at the beginning of Chapter 2 originally had a different narrative direction.",
+    "tema_clave": "lucia-chapter-2-original-direction",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Lucia Almost Had a Different Chapter 2 #RobNelson #Lucia #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "postal_retro",
+    "duracion": 54.4,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-boss-reveals-lucia-almost-had-a-different-story-for-chapter-2-3435671/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
