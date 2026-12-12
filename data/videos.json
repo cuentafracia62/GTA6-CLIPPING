@@ -5410,5 +5410,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-12-short-rockstar-executive-rob-nelson-shared-that-even-100",
+    "fecha": "2026-12-12T23:33:11+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar executive Rob Nelson shared that even 100-hour playthroughs left him frustrated by how impossible it is to see all of GTA 6's vast content in one run.",
+    "tema_clave": "rob-nelson-100-hour-playthroughs",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Dev Boss Spent 100 Hours and Missed Content #RobNelson #Leonida #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 45.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

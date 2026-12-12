@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-12 20:49 UTC*
+*Actualizado: 2026-12-12 23:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 108 | 22 | 2 | 58 | $0.00 |
+| 0 | 2 205 | 109 | 22 | 2 | 58 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-12 | short | GTA 6: Dev Boss Spent 100 Hours and Missed Content #RobNelson #Leonida #Shorts | error_subida | — |
 | 2026-12-12 | short | Why Bobby Lee Got Paid Almost Nothing for GTA 6 #BobbyLee #VoiceActing #Shorts | error_subida | — |
 | 2026-12-12 | short | GTA 6 Sets Game Awards Record Across Years #GameAwards #GOTY #Shorts | error_subida | — |
 | 2026-12-12 | short | GTA 6: Lucia Almost Had a Different Chapter 2 #RobNelson #Lucia #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-06 | short | GTA 6 Map vs Real Florida: How Accurately Was It Built? #Leonida #MapComparison #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6 Realism: Where Rockstar Draws the Line #RobNelson #Realism #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6: Pop Star Carly Rae Jepsen Becomes Gamer Over Soundtrack Hit #CarlyRaeJepsen #RunAwayWithMe | error_subida | — |
-| 2026-12-05 | short | GTA 6: Hidden Liberty City Map Discovered? #LibertyCity #Speclizer #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-12T23:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T20:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T16:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-11T23:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T20:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-11T17:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-11T14:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

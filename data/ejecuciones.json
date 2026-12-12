@@ -2809,5 +2809,22 @@
     "fin": "2026-12-12T20:49:28+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261212-232626-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-12T23:26:26+00:00",
+    "estado": "ok",
+    "fin": "2026-12-12T23:26:26+00:00"
+  },
+  {
+    "id": "20261212-232626-short",
+    "tipo": "short",
+    "inicio": "2026-12-12T23:26:26+00:00",
+    "estado": "error",
+    "tema": "Rockstar executive Rob Nelson shared that even 100-hour playthroughs left him frustrated by how impossible it is to see all of GTA 6's vast content in one run.",
+    "fin": "2026-12-12T23:33:12+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
