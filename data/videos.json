@@ -5510,5 +5510,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-rockstar-leadership-explains-how-the-earnest-roman",
+    "fecha": "2026-12-13T16:43:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar leadership explains how the earnest romance between Jason and Lucia fits naturally into Grand Theft Auto's satirical DNA.",
+    "tema_clave": "gta-6-romance-story-design",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Story: Why Rockstar Chose Romance #RobNelson #Storyline #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 42.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
