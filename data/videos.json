@@ -5460,5 +5460,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-miami-dade-county-s-mayor-officially-pardons-two-c",
+    "fecha": "2026-12-13T14:14:37+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Miami-Dade County's mayor officially pardons two Christmas pigs named after GTA 6 protagonists Jason and Lucia.",
+    "tema_clave": "miami-mayor-pardons-gta6-pigs",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Stars Just Got a Real Florida Pardon #Florida #Miami #Shorts",
+    "estructura": "three_things",
+    "estilo": "noche_miami",
+    "duracion": 49.8,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

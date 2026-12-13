@@ -2855,5 +2855,22 @@
     "fin": "2026-12-13T10:08:32+00:00",
     "error": "RuntimeError: Ninguna IA pudo responder: gemini: 743 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 740 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 364, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/ia.py\", line 253, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 743 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 740 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)\n"
+  },
+  {
+    "id": "20261213-135900-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-13T13:59:00+00:00",
+    "estado": "ok",
+    "fin": "2026-12-13T13:59:00+00:00"
+  },
+  {
+    "id": "20261213-135900-short",
+    "tipo": "short",
+    "inicio": "2026-12-13T13:59:00+00:00",
+    "estado": "error",
+    "tema": "Miami-Dade County's mayor officially pardons two Christmas pigs named after GTA 6 protagonists Jason and Lucia.",
+    "fin": "2026-12-13T14:14:38+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
