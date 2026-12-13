@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-13 20:41 UTC*
+*Actualizado: 2026-12-13 23:36 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 112 | 22 | 2 | 60 | $0.00 |
+| 0 | 2 205 | 113 | 22 | 2 | 60 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | GTA 6: Red Dead 2 Taught Rockstar a Big Lesson #RobNelson #RockstarGames #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6: How Much Real Florida Is in Leonida? #Leonida #Florida #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6 Story: Why Rockstar Chose Romance #RobNelson #Storyline #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6 Stars Just Got a Real Florida Pardon #Florida #Miami #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-07 | short | GTA 6 Budget: Did Rockstar Have Unlimited Money? #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6 Snow Weather Found in Game Files? Modder Rumor #Snow #Weather #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6: How Two Delays Led to History #GTA6Delay #ReleaseDate #Shorts | error_subida | — |
-| 2026-12-06 | short | GTA 6 Fashion Has a Fan-Built Home #GTAFits #GTA6Fashion #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-13T23:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T13:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-12T23:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T20:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T16:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T13:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
