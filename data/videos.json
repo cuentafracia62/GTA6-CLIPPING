@@ -5560,5 +5560,48 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-13-short-the-real-florida-behind-leonida",
+    "fecha": "2026-12-13T20:41:22+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The real Florida behind Leonida",
+    "tema_clave": "The real Florida behind Leonida",
+    "categoria": "mundo",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: How Much Real Florida Is in Leonida? #Leonida #Florida #Shorts",
+    "estructura": "question",
+    "estilo": "noche_miami",
+    "duracion": 52.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+      "https://en.wikipedia.org/wiki/Miami"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

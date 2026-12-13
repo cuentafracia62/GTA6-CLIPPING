@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-13 16:43 UTC*
+*Actualizado: 2026-12-13 20:41 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 111 | 22 | 2 | 60 | $0.00 |
+| 0 | 2 205 | 112 | 22 | 2 | 60 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-13 | short | GTA 6: How Much Real Florida Is in Leonida? #Leonida #Florida #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6 Story: Why Rockstar Chose Romance #RobNelson #Storyline #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6 Stars Just Got a Real Florida Pardon #Florida #Miami #Shorts | error_subida | — |
 | 2026-12-12 | short | GTA 6: Dev Boss Spent 100 Hours and Missed Content #RobNelson #Leonida #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-07 | short | GTA 6 Snow Weather Found in Game Files? Modder Rumor #Snow #Weather #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6: How Two Delays Led to History #GTA6Delay #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-06 | short | GTA 6 Fashion Has a Fan-Built Home #GTAFits #GTA6Fashion #Shorts | error_subida | — |
-| 2026-12-06 | short | GTA 6 Map vs Real Florida: How Accurately Was It Built? #Leonida #MapComparison #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-13T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T13:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T10:05 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 743 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 740 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
@@ -63,4 +64,3 @@
 - 2026-12-12T20:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T16:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-12T13:53 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T09:53 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 727 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 876 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
