@@ -1,6 +1,6 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-14 08:17 UTC*
+*Actualizado: 2026-12-14 10:57 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -54,6 +54,8 @@
 
 ## Errores recientes
 
+- 2026-12-14T10:49 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 828 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 726 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
+- 2026-12-14T10:33 · largo · `RuntimeError: Pollinations no devolvió imágenes`
 - 2026-12-14T08:17 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T23:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -62,5 +64,3 @@
 - 2026-12-13T10:05 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 743 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 740 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
 - 2026-12-13T09:58 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 882 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 880 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-13T07:56 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T23:26 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-12T20:41 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
