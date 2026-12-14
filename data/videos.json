@@ -5750,5 +5750,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-14-short-avenged-sevenfold-frontman-m-shadows-reveals-the-b",
+    "fecha": "2026-12-14T21:08:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Avenged Sevenfold frontman M. Shadows reveals the band was kept off GTA 6's radio by Slayer guitarist Kerry King.",
+    "tema_clave": "a7x-kerry-king-gta6-radio",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Did Kerry King Ban Avenged Sevenfold From GTA 6? #AvengedSevenfold #KerryKing #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 39.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/avenged-sevenfold-frontman-claims-they-were-kept-off-gta-6-by-metal-radio-host-3436431/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

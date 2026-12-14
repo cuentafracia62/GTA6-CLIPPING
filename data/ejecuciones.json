@@ -2982,5 +2982,22 @@
     "fin": "2026-12-14T17:46:39+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261214-210021-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-14T21:00:21+00:00",
+    "estado": "ok",
+    "fin": "2026-12-14T21:00:21+00:00"
+  },
+  {
+    "id": "20261214-210021-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T21:00:21+00:00",
+    "estado": "error",
+    "tema": "Avenged Sevenfold frontman M. Shadows reveals the band was kept off GTA 6's radio by Slayer guitarist Kerry King.",
+    "fin": "2026-12-14T21:08:19+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]

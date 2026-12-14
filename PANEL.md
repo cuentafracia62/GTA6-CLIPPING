@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-14 17:46 UTC*
+*Actualizado: 2026-12-14 21:08 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 115 | 22 | 2 | 61 | $0.00 |
+| 0 | 2 205 | 116 | 22 | 2 | 61 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-14 | short | Did Kerry King Ban Avenged Sevenfold From GTA 6? #AvengedSevenfold #KerryKing #Shorts | error_subida | — |
 | 2026-12-14 | short | GTA 6: How Vice City Evolved Into Leonida #Leonida #ViceDale #Shorts | error_subida | — |
 | 2026-12-14 | short | GTA 6 Achievement Gets Xbox Players Banned #XboxBan #ModerationFail #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6: Red Dead 2 Taught Rockstar a Big Lesson #RobNelson #RockstarGames #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-08 | short | GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Patch Fixes Game-Breaking Autosave Bugs #Autosave #GTAPatch #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6: Why Are the NPCs So Angry? #NPCs #RobNelson #Shorts | error_subida | — |
-| 2026-12-07 | short | GTA 6 Budget: Did Rockstar Have Unlimited Money? #RobNelson #GamesRadar #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-14T21:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T17:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T17:22 · short · `GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script mixes the original game's story with an unsupported development date and an unsupported GTA 6 comparison. The supplied source says development began on 4 April 1995, not simply “back in 199`
 - 2026-12-14T14:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-13T23:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T20:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T16:35 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-13T13:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
