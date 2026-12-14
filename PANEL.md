@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-14 10:57 UTC*
+*Actualizado: 2026-12-14 14:51 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 113 | 22 | 2 | 60 | $0.00 |
+| 0 | 2 205 | 114 | 22 | 2 | 60 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-14 | short | GTA 6 Achievement Gets Xbox Players Banned #XboxBan #ModerationFail #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6: Red Dead 2 Taught Rockstar a Big Lesson #RobNelson #RockstarGames #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6: How Much Real Florida Is in Leonida? #Leonida #Florida #Shorts | error_subida | — |
 | 2026-12-13 | short | GTA 6 Story: Why Rockstar Chose Romance #RobNelson #Storyline #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-07 | short | GTA 6: Why Are the NPCs So Angry? #NPCs #RobNelson #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6 Budget: Did Rockstar Have Unlimited Money? #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-07 | short | GTA 6 Snow Weather Found in Game Files? Modder Rumor #Snow #Weather #Shorts | error_subida | — |
-| 2026-12-07 | short | GTA 6: How Two Delays Led to History #GTA6Delay #ReleaseDate #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-14T14:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T10:49 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 828 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 726 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-14T10:33 · largo · `RuntimeError: Pollinations no devolvió imágenes`
 - 2026-12-14T08:17 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-13T13:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-13T10:05 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 743 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 740 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
 - 2026-12-13T09:58 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 882 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 880 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
-- 2026-12-13T07:56 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

@@ -5653,5 +5653,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-14-short-microsoft-acknowledges-an-issue-where-automated-xb",
+    "fecha": "2026-12-14T14:51:52+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Microsoft acknowledges an issue where automated Xbox moderation systems incorrectly suspended players after unlocking a profanely titled GTA 6 achievement.",
+    "tema_clave": "xbox-ai-ban-gta6-achievement",
+    "categoria": "noticia",
+    "interes_fuentes": 5,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Achievement Gets Xbox Players Banned #XboxBan #ModerationFail #Shorts",
+    "estructura": "three_things",
+    "estilo": "neon_atardecer",
+    "duracion": 44.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
+      "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+      "https://www.dexerto.com/gta/xbox-responds-as-gta-6-players-get-banned-for-completing-missions-3436383/",
+      "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
+      "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
