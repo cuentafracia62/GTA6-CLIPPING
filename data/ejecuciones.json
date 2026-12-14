@@ -2955,5 +2955,32 @@
     "fin": "2026-12-14T14:51:53+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261214-172213-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T17:22:13+00:00",
+    "estado": "error",
+    "tema": "The original Grand Theft Auto (1997): where it all began",
+    "fin": "2026-12-14T17:31:31+00:00",
+    "error": "GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script mixes the original game's story with an unsupported development date and an unsupported GTA 6 comparison. The supplied source says development began on 4 April 1995, not simply “back in 199",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 309, in guion_short\n    g = _revisar(g, art, \"45-second YouTube Short\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 209, in _revisar\n    raise GuionNoFiel(f\"el editor detectó que el guion no sale de las fuentes: {resp.get('problema', '')[:200]}\")\npipeline.guion.GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script mixes the original game's story with an unsupported development date and an unsupported GTA 6 comparison. The supplied source says development began on 4 April 1995, not simply “back in 199\n"
+  },
+  {
+    "id": "20261214-173332-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-14T17:33:32+00:00",
+    "estado": "ok",
+    "fin": "2026-12-14T17:33:32+00:00"
+  },
+  {
+    "id": "20261214-173332-short",
+    "tipo": "short",
+    "inicio": "2026-12-14T17:33:32+00:00",
+    "estado": "error",
+    "tema": "Vice City through the years: 1986 to Leonida",
+    "fin": "2026-12-14T17:46:39+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
