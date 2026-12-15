@@ -5842,5 +5842,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-15-short-epic-games-coo-daniel-vogel-claims-ai-could-replic",
+    "fecha": "2026-12-15T14:28:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Epic Games COO Daniel Vogel claims AI could replicate games like GTA 6 in mere months, sparking industry controversy",
+    "tema_clave": "epic-coo-ai-gta-6-claims",
+    "categoria": "noticia",
+    "interes_fuentes": 5,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Could AI Build It in Months? #EpicGames #ArtificialIntelligence #Shorts",
+    "estructura": "question",
+    "estilo": "postal_retro",
+    "duracion": 48.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
+      "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "https://www.polygon.com/epic-games-daniel-vogel-gta-6-ai-controversy/",
+      "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+      "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

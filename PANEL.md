@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-15 10:26 UTC*
+*Actualizado: 2026-12-15 14:28 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 117 | 22 | 2 | 61 | $0.00 |
+| 0 | 2 205 | 118 | 22 | 2 | 61 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-15 | short | GTA 6: Could AI Build It in Months? #EpicGames #ArtificialIntelligence #Shorts | error_subida | — |
 | 2026-12-14 | short | GTA 6: Why San Andreas Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
 | 2026-12-14 | short | Did Kerry King Ban Avenged Sevenfold From GTA 6? #AvengedSevenfold #KerryKing #Shorts | error_subida | — |
 | 2026-12-14 | short | GTA 6: How Vice City Evolved Into Leonida #Leonida #ViceDale #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-08 | short | GTA 6 Leads BAFTA Awards Longlist With 12 Nods #BAFTA #BAFTA2027 #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 Without a Console: Cloud Play Confirmed #Samsung #XboxCloud #Shorts | error_subida | — |
 | 2026-12-08 | short | GTA 6 App Turns Real Chores Into Side Quests #JessYin #App #Shorts | error_subida | — |
-| 2026-12-08 | short | GTA 6 Patch Fixes Game-Breaking Autosave Bugs #Autosave #GTAPatch #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-15T14:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T10:23 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 596 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 30 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`
 - 2026-12-15T10:15 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 483 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 696 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-15T07:53 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-14T17:22 · short · `GuionNoFiel: el editor detectó que el guion no sale de las fuentes: The script mixes the original game's story with an unsupported development date and an unsupported GTA 6 comparison. The supplied source says development began on 4 April 1995, not simply “back in 199`
 - 2026-12-14T14:29 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-14T10:49 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 828 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 726 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
-- 2026-12-14T10:33 · largo · `RuntimeError: Pollinations no devolvió imágenes`
