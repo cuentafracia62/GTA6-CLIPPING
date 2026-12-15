@@ -5998,5 +5998,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-15-short-grand-theft-auto-6-introduces-13-brand-new-crimes-",
+    "fecha": "2026-12-15T23:55:49+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Grand Theft Auto 6 introduces 13 brand-new crimes to the franchise, bringing the total in-game criminal offenses to at least 35.",
+    "tema_clave": "gta-6-new-crimes-list",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: 13 Brand-New Crimes Reported #NewCrimes #Gameplay #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 45.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -3068,5 +3068,22 @@
     "fin": "2026-12-15T21:02:15+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261215-234408-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-15T23:44:08+00:00",
+    "estado": "ok",
+    "fin": "2026-12-15T23:44:08+00:00"
+  },
+  {
+    "id": "20261215-234408-short",
+    "tipo": "short",
+    "inicio": "2026-12-15T23:44:08+00:00",
+    "estado": "error",
+    "tema": "Grand Theft Auto 6 introduces 13 brand-new crimes to the franchise, bringing the total in-game criminal offenses to at least 35.",
+    "fin": "2026-12-15T23:55:49+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
