@@ -6190,5 +6190,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-tattoo-parlor-customization-options-and-locations-",
+    "fecha": "2026-12-16T23:14:32+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Tattoo parlor customization options and locations across Leonida in GTA 6.",
+    "tema_clave": "gta-6-tattoo-parlor-locations",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Tattoo Parlors: 11 Locations and Exclusives #GTA6Tattoos #LeonidaMap #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 56.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-tattoos/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

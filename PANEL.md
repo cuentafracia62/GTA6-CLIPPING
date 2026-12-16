@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-16 20:09 UTC*
+*Actualizado: 2026-12-16 23:14 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 124 | 22 | 2 | 62 | $0.00 |
+| 0 | 2 205 | 125 | 22 | 2 | 62 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-16 | short | GTA 6 Tattoo Parlors: 11 Locations and Exclusives #GTA6Tattoos #LeonidaMap #Shorts | error_subida | — |
 | 2026-12-16 | short | GTA 6 Beaten in Under 22 Hours: World Record Reported #Speedrun #WorldRecord #Shorts | error_subida | — |
 | 2026-12-16 | short | The Cop Game That Accidentally Created GTA #DMAGames #MaxClifford #Shorts | error_subida | — |
 | 2026-12-16 | short | GTA 6 WAiNK App Made Real by Fans #WAiNK #CarScanner #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-10 | short | GTA 6 at Game Awards 2026: Total Sweep Tonight? #GameAwards #TGA2026 #Shorts | error_subida | — |
 | 2026-12-10 | short | GTA 6 reportedly sold 60 million copies in 21 days #AlineaAnalytics #GTA6Sales #Shorts | retenido_calidad | — |
 | 2026-12-10 | short | GTA 6 Has One Huge Record to Beat #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
-| 2026-12-09 | short | GTA 6 PC Steam Listing Rumor Debunked #SteamDB #PCGaming #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-16T22:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T13:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-15T23:44 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T17:01 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-15T14:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
