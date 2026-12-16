@@ -3131,5 +3131,22 @@
     "fin": "2026-12-16T13:53:48+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261216-161003-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-16T16:10:03+00:00",
+    "estado": "ok",
+    "fin": "2026-12-16T16:10:03+00:00"
+  },
+  {
+    "id": "20261216-161003-short",
+    "tipo": "short",
+    "inicio": "2026-12-16T16:10:03+00:00",
+    "estado": "error",
+    "tema": "The original Grand Theft Auto (1997): where it all began",
+    "fin": "2026-12-16T16:24:27+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
