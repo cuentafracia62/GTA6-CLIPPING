@@ -6048,5 +6048,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-a-real-world-website-inspired-by-gta-6-s-in-game-w",
+    "fecha": "2026-12-16T13:53:47+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A real-world website inspired by GTA 6's in-game WAiNK app allows users to scan and collect real cars.",
+    "tema_clave": "real-life-waink-app-gta-6",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 WAiNK App Made Real by Fans #WAiNK #CarScanner #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "grafico_limpio",
+    "duracion": 40.4,
+    "escenas": 6,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6s-waink-app-is-now-real-as-website-lets-you-scan-actual-cars-and-collect-them-3436760/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
