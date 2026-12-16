@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-16 16:24 UTC*
+*Actualizado: 2026-12-16 20:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 123 | 22 | 2 | 62 | $0.00 |
+| 0 | 2 205 | 124 | 22 | 2 | 62 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-16 | short | GTA 6 Beaten in Under 22 Hours: World Record Reported #Speedrun #WorldRecord #Shorts | error_subida | — |
 | 2026-12-16 | short | The Cop Game That Accidentally Created GTA #DMAGames #MaxClifford #Shorts | error_subida | — |
 | 2026-12-16 | short | GTA 6 WAiNK App Made Real by Fans #WAiNK #CarScanner #Shorts | error_subida | — |
 | 2026-12-15 | short | GTA 6: 13 Brand-New Crimes Reported #NewCrimes #Gameplay #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-10 | short | GTA 6 reportedly sold 60 million copies in 21 days #AlineaAnalytics #GTA6Sales #Shorts | retenido_calidad | — |
 | 2026-12-10 | short | GTA 6 Has One Huge Record to Beat #GTAVLaunch #SalesRecord #Shorts | retenido_calidad | — |
 | 2026-12-09 | short | GTA 6 PC Steam Listing Rumor Debunked #SteamDB #PCGaming #Shorts | error_subida | — |
-| 2026-12-09 | short | GTA 6 Online Delayed Until Summer 2027? #GTAOnline #Kotaku #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-16T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T13:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T09:29 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 759 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-16T09:31:2 | gemini: 681 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`
@@ -63,4 +64,3 @@
 - 2026-12-15T20:45 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T17:01 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-15T14:20 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-15T10:23 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 596 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 30 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`

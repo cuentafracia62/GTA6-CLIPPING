@@ -3148,5 +3148,22 @@
     "fin": "2026-12-16T16:24:27+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261216-200040-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-16T20:00:40+00:00",
+    "estado": "ok",
+    "fin": "2026-12-16T20:00:40+00:00"
+  },
+  {
+    "id": "20261216-200040-short",
+    "tipo": "short",
+    "inicio": "2026-12-16T20:00:40+00:00",
+    "estado": "error",
+    "tema": "A speedrunner has set the first sub-24-hour completion world record for GTA 6, finishing the main story in under 22 hours.",
+    "fin": "2026-12-16T20:09:13+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]

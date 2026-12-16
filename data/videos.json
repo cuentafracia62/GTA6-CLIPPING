@@ -6140,5 +6140,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-16-short-a-speedrunner-has-set-the-first-sub-24-hour-comple",
+    "fecha": "2026-12-16T20:09:13+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A speedrunner has set the first sub-24-hour completion world record for GTA 6, finishing the main story in under 22 hours.",
+    "tema_clave": "gta-6-beaten-under-24-hours-world-record",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Beaten in Under 22 Hours: World Record Reported #Speedrun #WorldRecord #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "postal_retro",
+    "duracion": 44.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/gta-6-speedrun-world-record-any-percent"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
