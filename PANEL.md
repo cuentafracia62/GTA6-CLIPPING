@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-17 16:23 UTC*
+*Actualizado: 2026-12-17 20:09 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 127 | 22 | 2 | 59 | $0.00 |
+| 0 | 2 205 | 128 | 22 | 2 | 56 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-17 | short | China Bans GTA 6 Livestreams #China #Bilibili #Shorts | error_subida | — |
 | 2026-12-17 | short | GTA 6 US Sales Record: Did It Really Save Gaming? #Circana #SalesRecord #Shorts | error_subida | — |
 | 2026-12-17 | short | GTA: Why San Andreas Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
 | 2026-12-16 | short | GTA 6 Tattoo Parlors: 11 Locations and Exclusives #GTA6Tattoos #LeonidaMap #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-11 | short | Can GTA 6 Sweep The Game Awards 2026? #TheGameAwards #GameAwards2026 #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Online: Summer 2027 at the Earliest? #GTA6Online #OnlineMode #Shorts | retenido_calidad | — |
 | 2026-12-10 | short | GTA 6 Online May Not Arrive Until Summer 2027 #GTA6Online #Summer2027 #Shorts | retenido_calidad | — |
-| 2026-12-10 | short | GTA 6 at Game Awards 2026: Total Sweep Tonight? #GameAwards #TGA2026 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-17T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T16:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T13:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T09:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic AP`
@@ -63,4 +64,3 @@
 - 2026-12-16T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T16:10 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-16T13:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T09:29 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 759 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-16T09:31:2 | gemini: 681 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`

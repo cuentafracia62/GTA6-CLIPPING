@@ -6337,5 +6337,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-china-tightens-enforcement-on-gta-6-by-banning-liv",
+    "fecha": "2026-12-17T20:09:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "China tightens enforcement on GTA 6 by banning livestreams on major platforms following controversy over an in-game Taiwan flag",
+    "tema_clave": "gta6-china-livestream-ban-taiwan",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "China Bans GTA 6 Livestreams #China #Bilibili #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 44.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+      "https://www.ign.com/articles/china-bans-gta-6-livestreaming"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
