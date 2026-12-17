@@ -6283,5 +6283,59 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-17-short-circana-industry-data-reveals-gta-6-smashed-sales-",
+    "fecha": "2026-12-17T16:23:26+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Circana industry data reveals GTA 6 smashed sales records to become the biggest video game launch in US history, driving record-breaking gaming spending for November 2026.",
+    "tema_clave": "gta-6-us-sales-records-november-circana",
+    "categoria": "noticia",
+    "interes_fuentes": 5,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 US Sales Record: Did It Really Save Gaming? #Circana #SalesRecord #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 48.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+      "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed",
+      "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
+      "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
