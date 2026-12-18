@@ -6481,5 +6481,58 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-the-witcher-4-developers-at-cd-projekt-red-praise-",
+    "fecha": "2026-12-18T13:42:21+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "The Witcher 4 developers at CD Projekt Red praise GTA 6's achievements and say its massive success reinforces confidence in the future of single-player games.",
+    "tema_clave": "witcher-4-leads-on-gta6-success",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Inspires The Witcher 4 Devs, But No Copying #CDProjektRed #TheWitcher4 #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 56.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
+      "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/",
+      "https://www.gamespot.com/articles/witcher-4-dev-in-awe-of-gta-6-wont-try-to-replicate-it/",
+      "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
