@@ -6534,5 +6534,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-a-newly-discovered-gta-6-glitch-allows-players-to-",
+    "fecha": "2026-12-18T16:27:27+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A newly discovered GTA 6 glitch allows players to permanently register and customize tanks and other restricted military vehicles.",
+    "tema_clave": "gta-6-tank-registration-exploit",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Glitch Lets You Permanently Register Tanks #Glitch #Exploit #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "noche_miami",
+    "duracion": 44.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-glitch-lets-players-register-a-tank-and-they-can-even-customize-it-3437273/",
+      "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
