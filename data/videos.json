@@ -6585,5 +6585,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-18-short-gta-6-s-record-breaking-trailers",
+    "fecha": "2026-12-18T21:33:36+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6's record-breaking trailers",
+    "tema_clave": "GTA 6's record-breaking trailers",
+    "categoria": "marketing",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Reveal: How Big Was It? #GTA6Trailer #Leonida #Shorts",
+    "estructura": "question",
+    "estilo": "neon_atardecer",
+    "duracion": 47.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

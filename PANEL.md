@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-18 16:27 UTC*
+*Actualizado: 2026-12-18 21:33 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 132 | 22 | 2 | 51 | $0.00 |
+| 0 | 2 205 | 133 | 22 | 2 | 50 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-18 | short | GTA 6 Reveal: How Big Was It? #GTA6Trailer #Leonida #Shorts | error_subida | — |
 | 2026-12-18 | short | GTA 6 Glitch Lets You Permanently Register Tanks #Glitch #Exploit #Shorts | error_subida | — |
 | 2026-12-18 | short | GTA 6 Inspires The Witcher 4 Devs, But No Copying #CDProjektRed #TheWitcher4 #Shorts | error_subida | — |
 | 2026-12-18 | largo | GTA 6 and San Andreas: Why Rockstar's 2004 Epic Still Matters | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-12 | short | GTA 6: Lucia Almost Had a Different Chapter 2 #RobNelson #Lucia #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Ending Spoiled at The Game Awards? #TheGameAwards #Spoilers #Shorts | error_subida | — |
 | 2026-12-11 | short | How Kerry King Vetoed Rockstar's GTA 6 Playlist #KerryKing #Slayer #Shorts | error_subida | — |
-| 2026-12-11 | short | GTA 6 Dominates The Game Awards with 10 Historic Wins #TheGameAwards #GOTY #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-18T21:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T16:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T13:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T09:57 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-17T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T16:12 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T13:33 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-17T09:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic AP`
