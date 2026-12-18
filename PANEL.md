@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-18 06:54 UTC*
+*Actualizado: 2026-12-18 10:35 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 129 | 22 | 2 | 51 | $0.00 |
+| 0 | 2 205 | 130 | 22 | 2 | 50 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-18 | largo | GTA 6 and San Andreas: Why Rockstar's 2004 Epic Still Matters | error_subida | — |
 | 2026-12-17 | short | GTA 6: How Vice City Changed Since 1986 #Leonida #ViceBeach #Shorts | error_subida | — |
 | 2026-12-17 | short | China Bans GTA 6 Livestreams #China #Bilibili #Shorts | error_subida | — |
 | 2026-12-17 | short | GTA 6 US Sales Record: Did It Really Save Gaming? #Circana #SalesRecord #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-11 | short | GTA 6 Dominates The Game Awards with 10 Historic Wins #TheGameAwards #GOTY #Shorts | error_subida | — |
 | 2026-12-11 | short | GTA 6 Star Wins Big and Calls Out AI #ManniLPerez #Lucia #Shorts | error_subida | — |
 | 2026-12-11 | short | Can GTA 6 Sweep The Game Awards 2026? #TheGameAwards #GameAwards2026 #Shorts | error_subida | — |
-| 2026-12-11 | short | GTA 6 Online: Summer 2027 at the Earliest? #GTA6Online #OnlineMode #Shorts | retenido_calidad | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,8 @@
 
 ## Errores recientes
 
+- 2026-12-18T09:57 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-18T09:08 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T06:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-17T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -62,5 +64,3 @@
 - 2026-12-17T09:18 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 'list' object has no attribute 'get' | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic AP`
 - 2026-12-17T09:09 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 815 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-17T09:12:0 | gemini: 30 escenas (esperaba 32-85) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias."`
 - 2026-12-17T06:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T22:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-16T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
