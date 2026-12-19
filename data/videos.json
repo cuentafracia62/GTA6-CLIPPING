@@ -6819,5 +6819,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-a-modder-turned-gta-6-s-in-game-entertainment-cons",
+    "fecha": "2026-12-19T23:00:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A modder turned GTA 6's in-game entertainment console into a playable PS2 emulator running Vice City Stories",
+    "tema_clave": "in-game-ps2-emulator-mod",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Hacker Runs PS2 Games Inside GTA 6? #Emulator #Modding #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/hacker-turns-gta-6s-in-game-console-into-a-real-ps2-emulator-so-jason-can-play-grand-theft-auto-vice-city-stories/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
