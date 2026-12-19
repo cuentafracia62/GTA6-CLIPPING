@@ -6685,5 +6685,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-gta-5-actor-ned-luke-defended-gta-6-s-narrative-st",
+    "fecha": "2026-12-19T13:29:21+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 5 actor Ned Luke defended GTA 6's narrative, stating its story is much better than his own game's.",
+    "tema_clave": "ned-luke-gta6-story-praise",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 5 Michael Actor Ned Luke Defends GTA 6 Story #NedLuke #MichaelDeSanta #Shorts",
+    "estructura": "before_after",
+    "estilo": "postal_retro",
+    "duracion": 42.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-5-michael-actor-says-gta-6s-story-is-much-better-than-his-game-3437948/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
