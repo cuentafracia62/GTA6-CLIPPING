@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-19 16:18 UTC*
+*Actualizado: 2026-12-19 20:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 136 | 22 | 2 | 51 | $0.00 |
+| 0 | 2 205 | 137 | 22 | 2 | 51 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-19 | short | GTA 6: The Entire 12-Year Timeline Explained #Timeline #RockstarGames #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 6: 3 Wild Facts About the 1997 Original #DMADesign #RaceNChase #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 5 Michael Actor Ned Luke Defends GTA 6 Story #NedLuke #MichaelDeSanta #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 6 Map Expansion Locations Teased by Sleuths #GTA6Map #Leonida #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-13 | short | GTA 6 Stars Just Got a Real Florida Pardon #Florida #Miami #Shorts | error_subida | — |
 | 2026-12-12 | short | GTA 6: Dev Boss Spent 100 Hours and Missed Content #RobNelson #Leonida #Shorts | error_subida | — |
 | 2026-12-12 | short | Why Bobby Lee Got Paid Almost Nothing for GTA 6 #BobbyLee #VoiceActing #Shorts | error_subida | — |
-| 2026-12-12 | short | GTA 6 Sets Game Awards Record Across Years #GameAwards #GOTY #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-19T19:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T15:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T13:16 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T09:06 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 722 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-19T09:09:1 | gemini: 867 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`
@@ -63,4 +64,3 @@
 - 2026-12-18T21:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T16:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-18T13:28 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-18T09:57 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
