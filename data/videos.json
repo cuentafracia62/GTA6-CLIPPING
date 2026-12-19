@@ -6635,5 +6635,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-19-short-community-investigators-uncover-clues-pointing-to-",
+    "fecha": "2026-12-19T00:07:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Community investigators uncover clues pointing to three possible map expansion locations for future GTA 6 content.",
+    "tema_clave": "gta-6-dlc-map-expansion-clues",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "rumor",
+    "titulo_yt": "GTA 6 Map Expansion Locations Teased by Sleuths #GTA6Map #Leonida #Shorts",
+    "estructura": "fact_check",
+    "estilo": "grafico_limpio",
+    "duracion": 43.6,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dlc-clues-point-toward-3-possible-new-locations-rockstar-sleuths-reckon/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

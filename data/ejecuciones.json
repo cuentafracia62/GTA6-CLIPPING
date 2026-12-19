@@ -3317,5 +3317,22 @@
     "fin": "2026-12-18T21:33:36+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261218-235728-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-18T23:57:28+00:00",
+    "estado": "ok",
+    "fin": "2026-12-18T23:57:28+00:00"
+  },
+  {
+    "id": "20261218-235728-short",
+    "tipo": "short",
+    "inicio": "2026-12-18T23:57:28+00:00",
+    "estado": "error",
+    "tema": "Community investigators uncover clues pointing to three possible map expansion locations for future GTA 6 content.",
+    "fin": "2026-12-19T00:07:24+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
