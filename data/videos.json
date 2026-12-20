@@ -6911,5 +6911,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-20-short-locations-and-methods-to-acquire-and-register-the-",
+    "fecha": "2026-12-20T13:45:45+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Locations and methods to acquire and register the Truffade Thrax supercar in GTA 6",
+    "tema_clave": "gta-6-truffade-thrax-locations",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: How to Find the Truffade Thrax #TruffadeThrax #CarLocations #Shorts",
+    "estructura": "three_things",
+    "estilo": "neon_atardecer",
+    "duracion": 43.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
