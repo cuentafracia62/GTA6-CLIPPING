@@ -6869,5 +6869,47 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-20-largo-the-original-grand-theft-auto-1997-where-it-all-be",
+    "fecha": "2026-12-20T09:40:17+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "The original Grand Theft Auto (1997): where it all began",
+    "tema_clave": "The original Grand Theft Auto (1997): where it all began",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Origins: How the 1997 Original Built the Franchise",
+    "estructura": null,
+    "estilo": "grafico_limpio",
+    "duracion": 459.0,
+    "escenas": 54,
+    "clips_reales": 32,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_(video_game)"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
