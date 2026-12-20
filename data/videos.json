@@ -6962,5 +6962,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-20-short-bioshock-and-judas-creator-ken-levine-praised-gta-",
+    "fecha": "2026-12-20T16:15:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "BioShock and Judas creator Ken Levine praised GTA 6, stating its release has given a spark to the whole video game industry.",
+    "tema_clave": "ken-levine-praises-gta-6-industry-spark",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Ken Levine Praises GTA 6 as Truly Next-Gen #KenLevine #BioShock #Shorts",
+    "estructura": "question",
+    "estilo": "neon_atardecer",
+    "duracion": 49.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
