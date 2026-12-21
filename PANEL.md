@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-20 23:12 UTC*
+*Actualizado: 2026-12-21 02:52 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 143 | 22 | 2 | 51 | $0.00 |
+| 0 | 2 205 | 144 | 22 | 2 | 51 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-21 | short | GTA 6: The Full Timeline of Our Wait #Timeline #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-20 | short | GTA 6: Every Delay Explained #Delays #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-20 | short | GTA 6: Can It Match San Andreas? #SanAndreas #CJ #Shorts | error_subida | — |
 | 2026-12-20 | short | Ken Levine Praises GTA 6 as Truly Next-Gen #KenLevine #BioShock #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-14 | short | GTA 6: Why San Andreas Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
 | 2026-12-14 | short | Did Kerry King Ban Avenged Sevenfold From GTA 6? #AvengedSevenfold #KerryKing #Shorts | error_subida | — |
 | 2026-12-14 | short | GTA 6: How Vice City Evolved Into Leonida #Leonida #ViceDale #Shorts | error_subida | — |
-| 2026-12-14 | short | GTA 6 Achievement Gets Xbox Players Banned #XboxBan #ModerationFail #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-21T02:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T23:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T16:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-20T06:49 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T22:55 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-19T19:58 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-19T15:59 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
