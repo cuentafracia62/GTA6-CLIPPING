@@ -7170,5 +7170,63 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-21-largo-san-andreas-why-it-still-matters",
+    "fecha": "2026-12-21T18:43:17+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "San Andreas: why it still matters",
+    "tema_clave": "San Andreas: why it still matters",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 and San Andreas: Why 2004 Still Shapes Modern Gaming",
+    "estructura": null,
+    "estilo": "noche_miami",
+    "duracion": 454.0,
+    "escenas": 49,
+    "clips_reales": 29,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
