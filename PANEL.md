@@ -1,10 +1,10 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-21 18:59 UTC*
+*Actualizado: 2026-12-21 21:31 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 145 | 22 | 2 | 48 | $0.00 |
+| 0 | 2 205 | 145 | 22 | 2 | 49 | $0.00 |
 
 ## Últimos videos
 
@@ -54,6 +54,8 @@
 
 ## Errores recientes
 
+- 2026-12-21T21:25 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-21T21:28:0 | gemini: 429 RESOURCE_EXHAUSTED. {'err`
+- 2026-12-21T21:14 · short · `GuionNoFiel: noticia sin revisión del editor: no la publico`
 - 2026-12-21T18:48 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 764 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-21T18:56:5 | gemini: 789 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`
 - 2026-12-21T17:59 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-21T14:54 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -62,5 +64,3 @@
 - 2026-12-20T20:00 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T16:04 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-20T13:21 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T09:05 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-20T08:58 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 597 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 719 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`

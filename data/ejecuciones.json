@@ -3553,5 +3553,38 @@
     "fin": "2026-12-21T18:59:39+00:00",
     "error": "RuntimeError: Ninguna IA pudo responder: gemini: 764 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T18:56:5 | gemini: 789 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or al",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 364, in guion_largo\n    g = ia.generar_json(prompt, max_tokens=48000, validar=lambda d: _normalizar(d, *minimos))\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/ia.py\", line 253, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 764 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T18:56:5 | gemini: 789 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T18:59:3\n"
+  },
+  {
+    "id": "20261221-211444-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-21T21:14:44+00:00",
+    "estado": "ok",
+    "fin": "2026-12-21T21:14:44+00:00"
+  },
+  {
+    "id": "20261221-211444-short",
+    "tipo": "short",
+    "inicio": "2026-12-21T21:14:44+00:00",
+    "estado": "error",
+    "tema": "Platform achievement data reveals that nearly 90% of GTA 6 players have not finished the main story a month after launch.",
+    "fin": "2026-12-21T21:23:31+00:00",
+    "error": "GuionNoFiel: noticia sin revisión del editor: no la publico",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 191, in crear_video\n    g = guion.guion_short(art) if vertical else guion.guion_largo(art, prueba=prueba)\n        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 309, in guion_short\n    g = _revisar(g, art, \"45-second YouTube Short\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/guion.py\", line 207, in _revisar\n    raise GuionNoFiel(\"noticia sin revisión del editor: no la publico\")\npipeline.guion.GuionNoFiel: noticia sin revisión del editor: no la publico\n"
+  },
+  {
+    "id": "20261221-212532-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-21T21:25:32+00:00",
+    "estado": "ok",
+    "fin": "2026-12-21T21:25:32+00:00"
+  },
+  {
+    "id": "20261221-212532-short",
+    "tipo": "short",
+    "inicio": "2026-12-21T21:25:32+00:00",
+    "estado": "error",
+    "fin": "2026-12-21T21:31:02+00:00",
+    "error": "RuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T21:28:0 | gemini: 429 RESOURCE_EXHAUSTED. {'err",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 188, in crear_video\n    art = investigacion.elegir_tema(formato, tema)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/investigacion.py\", line 304, in elegir_tema\n    art = tema_noticia(formato)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/investigacion.py\", line 250, in tema_noticia\n    resp = ia.generar_json(ELEGIR.format(hoy=dt.date.today().isoformat(), lista=lista, formato=formato,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/ia.py\", line 253, in generar_json\n    raise RuntimeError(\"Ninguna IA pudo responder: \" + \" | \".join(errores))\nRuntimeError: Ninguna IA pudo responder: gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T21:28:0 | gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 400: {\"success\":false,\"error\":{\"message\":\"Invalid model or alias: \\\"openai/gpt-6-luna:classic\\\". Must be a valid model name or alias.\",\"code\":\"BAD_REQUEST\",\"timestamp\":\"2026-12-21T21:30:5\n"
   }
 ]
