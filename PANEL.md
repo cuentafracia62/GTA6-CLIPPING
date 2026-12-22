@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-22 19:49 UTC*
+*Actualizado: 2026-12-22 21:48 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 147 | 22 | 2 | 54 | $0.00 |
+| 0 | 2 205 | 148 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-22 | short | Official GTA 6 Action Figures Reported #Sideshow #Collectibles #Shorts | error_subida | — |
 | 2026-12-22 | short | GTA 6: Why Vice City Is Rockstar's Best Setting #ViceCity #RockstarGames #Shorts | error_subida | — |
 | 2026-12-21 | short | 90% of GTA 6 Players Haven't Finished the Story #Trophies #Achievements #Shorts | error_subida | — |
 | 2026-12-21 | largo | GTA 6 and San Andreas: Why 2004 Still Shapes Modern Gaming | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-15 | short | GTA 6: 13 Brand-New Crimes Reported #NewCrimes #Gameplay #Shorts | error_subida | — |
 | 2026-12-15 | short | GTA 6 Boss on Series Future: More Gameplay Left? #RobNelson #RockstarNorth #Shorts | error_subida | — |
 | 2026-12-15 | short | GTA 6 Players Are Robbing Stores With Manure #Heist #Manure #Shorts | error_subida | — |
-| 2026-12-15 | short | GTA 6: Could AI Build It in Months? #EpicGames #ArtificialIntelligence #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-22T21:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T19:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T16:33 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 796 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T16:36:2 | gemini: 720 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`
 - 2026-12-22T16:10 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 710 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 737 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-22T02:25 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T02:26:4 | gemini: None | pollinations: Po`
 - 2026-12-22T02:22 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T02:22:5 | gemini: None | pollinations: Po`
 - 2026-12-22T01:55 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest fe | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T01:56:1 | gemini: None | pollinations: Po`
-- 2026-12-22T01:46 · short · `RuntimeError: Ninguna IA pudo responder: gemini: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T01:53:1 | gemini: None | pollinations: Po`

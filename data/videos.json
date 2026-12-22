@@ -7321,5 +7321,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-22-short-rockstar-games-partners-with-sideshow-collectibles",
+    "fecha": "2026-12-22T21:48:04+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games partners with Sideshow Collectibles to release official GTA 6 action figures.",
+    "tema_clave": "gta-6-sideshow-collectibles-action-figures",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Official GTA 6 Action Figures Reported #Sideshow #Collectibles #Shorts",
+    "estructura": "fact_check",
+    "estilo": "grafico_limpio",
+    "duracion": 44.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
