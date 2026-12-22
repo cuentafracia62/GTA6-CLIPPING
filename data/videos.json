@@ -7282,7 +7282,7 @@
   },
   {
     "id": "2026-12-22-short-why-vice-city-became-a-fan-favorite",
-    "fecha": "2026-12-22T03:36:34+00:00",
+    "fecha": "2026-12-22T19:49:08+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Why Vice City became a fan favorite",
@@ -7290,10 +7290,10 @@
     "categoria": "historia_saga",
     "interes_fuentes": null,
     "estado_historia": "confirmed",
-    "titulo_yt": "How Vice City Changed Open-World Games Forever #ViceCity #RockstarGames #Shorts",
-    "estructura": "before_after",
+    "titulo_yt": "GTA 6: Why Vice City Is Rockstar's Best Setting #ViceCity #RockstarGames #Shorts",
+    "estructura": "question",
     "estilo": "postal_retro",
-    "duracion": 45.7,
+    "duracion": 51.9,
     "escenas": 7,
     "clips_reales": 2,
     "musica": "pulso synth generado",
@@ -7305,7 +7305,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -7313,7 +7313,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.5-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
