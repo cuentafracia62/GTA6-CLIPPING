@@ -7473,5 +7473,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-fable-creator-peter-molyneux-and-other-industry-ga",
+    "fecha": "2026-12-23T19:21:16+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Fable creator Peter Molyneux and other industry game developers praise GTA 6 as a once-in-a-generation achievement.",
+    "tema_clave": "molyneux-developers-praise-gta6",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Game Developers Call It a Once-in-a-Generation Feat #PeterMolyneux #GameDev #Shorts",
+    "estructura": "fact_check",
+    "estilo": "noche_miami",
+    "duracion": 49.3,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+      "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
