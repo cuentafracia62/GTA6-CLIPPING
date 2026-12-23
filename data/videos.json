@@ -7423,5 +7423,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-rockstar-games-discusses-the-decision-to-bring-bac",
+    "fecha": "2026-12-23T03:00:39+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games discusses the decision to bring back a key legacy character in GTA 6's storyline.",
+    "tema_clave": "rockstar-legacy-character-return",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Brings Back Niko Bellic: Rockstar Explains Why #NikoBellic #GTA4 #Shorts",
+    "estructura": "before_after",
+    "estilo": "neon_atardecer",
+    "duracion": 48.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

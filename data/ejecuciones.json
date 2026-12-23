@@ -3754,5 +3754,22 @@
     "fin": "2026-12-23T00:02:25+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261223-024313-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-23T02:43:13+00:00",
+    "estado": "ok",
+    "fin": "2026-12-23T02:43:13+00:00"
+  },
+  {
+    "id": "20261223-024313-short",
+    "tipo": "short",
+    "inicio": "2026-12-23T02:43:13+00:00",
+    "estado": "error",
+    "tema": "Rockstar Games discusses the decision to bring back a key legacy character in GTA 6's storyline.",
+    "fin": "2026-12-23T03:00:39+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
