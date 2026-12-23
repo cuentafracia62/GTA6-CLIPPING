@@ -7524,5 +7524,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-23-short-gta-6-lucia-actress-manni-l-perez-reprises-her-rol",
+    "fecha": "2026-12-23T21:41:49+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 Lucia actress Manni L. Perez reprises her role in a new music video with Travis Scott.",
+    "tema_clave": "manni-perez-travis-scott-music-video",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6: Lucia Returns in Real Life #ManniLPerez #TravisScott #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 42.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+      "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

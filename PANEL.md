@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-23 19:21 UTC*
+*Actualizado: 2026-12-23 21:41 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 151 | 22 | 2 | 54 | $0.00 |
+| 0 | 2 205 | 152 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-23 | short | GTA 6: Lucia Returns in Real Life #ManniLPerez #TravisScott #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6: Game Developers Call It a Once-in-a-Generation Feat #PeterMolyneux #GameDev #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6 Brings Back Niko Bellic: Rockstar Explains Why #NikoBellic #GTA4 #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6 Cut Its Playable Post-Ending Epilogue #RobNelson #RockstarNorth #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-16 | short | GTA 6 Tattoo Parlors: 11 Locations and Exclusives #GTA6Tattoos #LeonidaMap #Shorts | error_subida | — |
 | 2026-12-16 | short | GTA 6 Beaten in Under 22 Hours: World Record Reported #Speedrun #WorldRecord #Shorts | error_subida | — |
 | 2026-12-16 | short | The Cop Game That Accidentally Created GTA #DMAGames #MaxClifford #Shorts | error_subida | — |
-| 2026-12-16 | short | GTA 6 WAiNK App Made Real by Fans #WAiNK #CarScanner #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-23T21:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T19:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T16:00 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 29 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 579 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`
 - 2026-12-23T15:52 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 650 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 704 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-22T21:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T19:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-22T16:33 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 796 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or alias.","code":"BAD_REQUEST","timestamp":"2026-12-22T16:36:2 | gemini: 720 palabras (esperaba 950-2100) | pollinations: Pollinations 400: {"success":false,"error":{"message":"Invalid model or alias: \"openai/gpt-6-luna:classic\". Must be a valid model name or al`
-- 2026-12-22T16:10 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 710 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 737 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
