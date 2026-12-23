@@ -7371,5 +7371,57 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-22-short-rockstar-games-leadership-discusses-creative-decis",
+    "fecha": "2026-12-23T00:02:25+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games leadership discusses creative decisions behind GTA 6's ending, explaining why an endgame set after the final mission was cut.",
+    "tema_clave": "rockstar-explains-gta6-ending-design",
+    "categoria": "noticia",
+    "interes_fuentes": 3,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Cut Its Playable Post-Ending Epilogue #RobNelson #RockstarNorth #Shorts",
+    "estructura": "three_things",
+    "estilo": "noche_miami",
+    "duracion": 53.2,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/",
+      "https://www.videogameschronicle.com/features/rockstar-explains-gta-6-ending/",
+      "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
