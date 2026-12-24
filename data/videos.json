@@ -7720,5 +7720,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-24-short-ernesto-voice-actor-ed-trucco-addresses-story-dlc-",
+    "fecha": "2026-12-24T21:46:16+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Ernesto voice actor Ed Trucco addresses story DLC prospects for GTA 6, expressing hope that Rockstar Games will expand on his character's narrative",
+    "tema_clave": "gta-6-ernesto-actor-story-dlc-hopes",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Story DLC? Ernesto Voice Actor Speaks Out #GTA6DLC #EdTrucco #Shorts",
+    "estructura": "three_things",
+    "estilo": "neon_atardecer",
+    "duracion": 51.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-actor-adresses-potential-story-dlc-amid-fan-theories-3438743/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

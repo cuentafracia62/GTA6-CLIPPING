@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-24 19:15 UTC*
+*Actualizado: 2026-12-24 21:46 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 155 | 22 | 2 | 54 | $0.00 |
+| 0 | 2 205 | 156 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-24 | short | GTA 6 Story DLC? Ernesto Voice Actor Speaks Out #GTA6DLC #EdTrucco #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6: How Vice City Evolved from 1986 to Leonida #ViceCity #Leonida #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6: Game Devs Praise Revolutionary NPC Detail #GamesRadar #NPCs #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6 Actor Receives Death Threats Over Lucia #GTA6Actor #BoobieIke #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-17 | short | GTA 6: How Vice City Changed Since 1986 #Leonida #ViceBeach #Shorts | error_subida | — |
 | 2026-12-17 | short | China Bans GTA 6 Livestreams #China #Bilibili #Shorts | error_subida | — |
 | 2026-12-17 | short | GTA 6 US Sales Record: Did It Really Save Gaming? #Circana #SalesRecord #Shorts | error_subida | — |
-| 2026-12-17 | short | GTA: Why San Andreas Still Matters #SanAndreas #RockstarGames #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-24T21:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T19:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T16:01 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 555 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 28 escenas (esperaba 32-85) | pollinations: 10 escenas (esperaba 32-85)`
 - 2026-12-24T15:46 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 921 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85) | gemini: 734 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`
@@ -63,4 +64,3 @@
 - 2026-12-23T21:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T19:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T16:00 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 29 escenas (esperaba 32-85) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 579 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 cha`
-- 2026-12-23T15:52 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 650 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 704 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
