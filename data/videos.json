@@ -7920,5 +7920,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-former-rockstar-technical-director-obbe-vermeij-re",
+    "fecha": "2026-12-25T19:46:10+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Former Rockstar technical director Obbe Vermeij reflects on GTA San Andreas development and competing during the early 2000s era",
+    "tema_clave": "obbe-vermeij-san-andreas-reflection",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Rockstar's Surprising Secret History Revealed #ObbeVermeij #SanAndreas #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 39.0,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
