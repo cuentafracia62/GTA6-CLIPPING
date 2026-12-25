@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-25 20:02 UTC*
+*Actualizado: 2026-12-25 23:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 160 | 22 | 2 | 54 | $0.00 |
+| 0 | 2 205 | 161 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | Will AI Build the Game That Tops GTA 6? #RedDead3 #RockstarGames #Shorts | error_subida | — |
 | 2026-12-25 | short | GTA 6 Dog Poop Feature Revealed by Rockstar Boss #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-25 | largo | GTA 6 Vice City Roots: Why Fans Fell in Love | error_subida | — |
 | 2026-12-25 | short | GTA 6 Christmas Easter Eggs Reported in Leonida #EasterEggs #Christmas #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-19 | short | GTA 6 Map Expansion Locations Teased by Sleuths #GTA6Map #Leonida #Shorts | error_subida | — |
 | 2026-12-18 | short | GTA 6 Reveal: How Big Was It? #GTA6Trailer #Leonida #Shorts | error_subida | — |
 | 2026-12-18 | short | GTA 6 Glitch Lets You Permanently Register Tanks #Glitch #Exploit #Shorts | error_subida | — |
-| 2026-12-18 | short | GTA 6 Inspires The Witcher 4 Devs, But No Copying #CDProjektRed #TheWitcher4 #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-25T23:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T16:28 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 693 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85) | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: 7 escenas (esperaba 32-85)`
 - 2026-12-25T15:49 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-24T21:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T19:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T16:01 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 555 palabras (esperaba 950-2100) | pollinations: 8 escenas (esperaba 32-85) | gemini: 28 escenas (esperaba 32-85) | pollinations: 10 escenas (esperaba 32-85)`
-- 2026-12-24T15:46 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 921 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85) | gemini: 734 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`

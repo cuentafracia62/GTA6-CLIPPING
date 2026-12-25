@@ -3969,5 +3969,22 @@
     "fin": "2026-12-25T20:02:09+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261225-233144-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-25T23:31:44+00:00",
+    "estado": "ok",
+    "fin": "2026-12-25T23:31:44+00:00"
+  },
+  {
+    "id": "20261225-233144-short",
+    "tipo": "short",
+    "inicio": "2026-12-25T23:31:44+00:00",
+    "estado": "error",
+    "tema": "Former GTA technical director Obbe Vermeij suggests Rockstar will need to embrace AI to outdo GTA 6 in Red Dead Redemption 3.",
+    "fin": "2026-12-25T23:42:58+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]

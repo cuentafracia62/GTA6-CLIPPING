@@ -7970,5 +7970,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-former-gta-technical-director-obbe-vermeij-suggest",
+    "fecha": "2026-12-25T23:42:58+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Former GTA technical director Obbe Vermeij suggests Rockstar will need to embrace AI to outdo GTA 6 in Red Dead Redemption 3.",
+    "tema_clave": "ex-dev-ai-rdr3-outdo-gta6",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Will AI Build the Game That Tops GTA 6? #RedDead3 #RockstarGames #Shorts",
+    "estructura": "fact_check",
+    "estilo": "neon_atardecer",
+    "duracion": 48.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/ex-gta-dev-says-rockstar-will-outdo-gta-6-by-using-ai-to-make-red-dead-redemption-3-3439033/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
