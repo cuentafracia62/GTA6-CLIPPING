@@ -7812,5 +7812,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-short-players-can-discover-several-christmas-themed-east",
+    "fecha": "2026-12-25T02:48:40+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Players can discover several Christmas-themed easter eggs and holiday secrets hidden across Leonida in GTA 6.",
+    "tema_clave": "gta6-christmas-easter-eggs",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Christmas Easter Eggs Reported in Leonida #EasterEggs #Christmas #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "neon_atardecer",
+    "duracion": 47.1,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-24 23:49 UTC*
+*Actualizado: 2026-12-25 02:48 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 157 | 22 | 2 | 54 | $0.00 |
+| 0 | 2 205 | 158 | 22 | 2 | 55 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-25 | short | GTA 6 Christmas Easter Eggs Reported in Leonida #EasterEggs #Christmas #Shorts | error_subida | — |
 | 2026-12-24 | short | How the Original Grand Theft Auto Almost Wasn't Made #RaceNChase #DMADesign #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6 Story DLC? Ernesto Voice Actor Speaks Out #GTA6DLC #EdTrucco #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6: How Vice City Evolved from 1986 to Leonida #ViceCity #Leonida #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-18 | short | GTA 6 Inspires The Witcher 4 Devs, But No Copying #CDProjektRed #TheWitcher4 #Shorts | error_subida | — |
 | 2026-12-18 | largo | GTA 6 and San Andreas: Why Rockstar's 2004 Epic Still Matters | error_subida | — |
 | 2026-12-17 | short | GTA 6: How Vice City Changed Since 1986 #Leonida #ViceBeach #Shorts | error_subida | — |
-| 2026-12-17 | short | China Bans GTA 6 Livestreams #China #Bilibili #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-25T02:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T23:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T21:23 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-24T19:06 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-24T02:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T23:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-23T21:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-23T19:14 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
