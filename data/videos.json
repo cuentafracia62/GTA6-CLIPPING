@@ -7862,5 +7862,63 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-25-largo-why-vice-city-became-a-fan-favorite",
+    "fecha": "2026-12-25T16:23:54+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Why Vice City became a fan favorite",
+    "tema_clave": "Why Vice City became a fan favorite",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Vice City Roots: Why Fans Fell in Love",
+    "estructura": null,
+    "estilo": "postal_retro",
+    "duracion": 454.0,
+    "escenas": 53,
+    "clips_reales": 31,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
