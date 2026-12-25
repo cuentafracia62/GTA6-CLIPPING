@@ -1,6 +1,6 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-25 19:46 UTC*
+*Actualizado: 2026-12-25 20:02 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-25 | short | Rockstar's Surprising Secret History Revealed #ObbeVermeij #SanAndreas #Shorts | error_subida | — |
+| 2026-12-25 | short | GTA 6 Dog Poop Feature Revealed by Rockstar Boss #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-25 | largo | GTA 6 Vice City Roots: Why Fans Fell in Love | error_subida | — |
 | 2026-12-25 | short | GTA 6 Christmas Easter Eggs Reported in Leonida #EasterEggs #Christmas #Shorts | error_subida | — |
 | 2026-12-24 | short | How the Original Grand Theft Auto Almost Wasn't Made #RaceNChase #DMADesign #Shorts | error_subida | — |
@@ -54,7 +54,7 @@
 
 ## Errores recientes
 
-- 2026-12-25T18:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-25T19:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T16:28 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 693 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85) | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: 7 escenas (esperaba 32-85)`
 - 2026-12-25T15:49 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T13:30 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
