@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-26 15:31 UTC*
+*Actualizado: 2026-12-26 18:03 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 162 | 22 | 2 | 53 | $0.00 |
+| 0 | 2 205 | 163 | 22 | 2 | 53 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-26 | short | GTA 6 Roleplay Teased by Official SixM Trademark #SixM #FiveM #Shorts | error_subida | — |
 | 2026-12-26 | short | GTA 6: Why Rockstar Locked the Postgame Penthouse #RockstarGames #Postgame #Shorts | error_subida | — |
 | 2026-12-25 | short | Will AI Build the Game That Tops GTA 6? #RedDead3 #RockstarGames #Shorts | error_subida | — |
 | 2026-12-25 | short | GTA 6 Dog Poop Feature Revealed by Rockstar Boss #RobNelson #GamesRadar #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-19 | short | GTA 6: 3 Wild Facts About the 1997 Original #DMADesign #RaceNChase #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 5 Michael Actor Ned Luke Defends GTA 6 Story #NedLuke #MichaelDeSanta #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 6 Map Expansion Locations Teased by Sleuths #GTA6Map #Leonida #Shorts | error_subida | — |
-| 2026-12-18 | short | GTA 6 Reveal: How Big Was It? #GTA6Trailer #Leonida #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-26T17:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T15:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 30 escenas (esperaba 32-85) | pollinations: 9 escenas (esperaba 32-85) | gemini: 685 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
 - 2026-12-26T14:58 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 691 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 698 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-26T12:50 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-25T16:28 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 693 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85) | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: 7 escenas (esperaba 32-85)`
 - 2026-12-25T15:49 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T13:30 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T02:42 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

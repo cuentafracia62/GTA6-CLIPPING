@@ -8070,5 +8070,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-rockstar-games-trademarks-sixm-signaling-official-",
+    "fecha": "2026-12-26T18:03:49+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar Games trademarks 'SixM', signaling official future plans for GTA 6 Online roleplay servers.",
+    "tema_clave": "gta6-sixm-trademark-rp",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Roleplay Teased by Official SixM Trademark #SixM #FiveM #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 45.4,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
