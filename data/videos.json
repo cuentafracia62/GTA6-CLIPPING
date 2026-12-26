@@ -8170,5 +8170,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-a-recent-gta-6-update-reportedly-includes-a-hidden",
+    "fecha": "2026-12-26T23:19:33+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A recent GTA 6 update reportedly includes a hidden setting allowing players to turn off the game's heavily criticized vignette effect.",
+    "tema_clave": "gta-6-hidden-vignette-setting",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Hidden Patch Note: Vignette Removal? #Vignette #RockstarGames #Shorts",
+    "estructura": "why_it_matters",
+    "estilo": "postal_retro",
+    "duracion": 43.1,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
