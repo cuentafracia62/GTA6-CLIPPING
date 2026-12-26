@@ -8020,5 +8020,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-rockstar-leadership-explains-why-jason-and-lucia-r",
+    "fecha": "2026-12-26T02:37:54+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Rockstar leadership explains why Jason and Lucia remain in their post-game penthouse safehouse after completing GTA 6's story.",
+    "tema_clave": "gta-6-post-game-safehouse-explanation",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Why Rockstar Locked the Postgame Penthouse #RockstarGames #Postgame #Shorts",
+    "estructura": "before_after",
+    "estilo": "grafico_limpio",
+    "duracion": 53.1,
+    "escenas": 9,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/rockstar-reveals-why-gta-6-players-are-stuck-with-the-worst-safe-house-after-finishing-the-story-3439129/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
