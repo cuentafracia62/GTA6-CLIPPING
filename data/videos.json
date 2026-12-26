@@ -8120,5 +8120,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-26-short-a-medical-association-representing-38-000-emergenc",
+    "fecha": "2026-12-26T20:24:15+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A medical association representing 38,000 emergency room doctors is calling on Rockstar Games to ban violence inside GTA 6 hospitals.",
+    "tema_clave": "er-doctors-hospital-violence-ban",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6: Doctors Demand Safe Hospitals #Hospitals #Doctors #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 56.2,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/38000-doctors-want-rockstar-to-ban-violence-in-gta-6-hospitals-3439299/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
