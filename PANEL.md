@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-27 21:02 UTC*
+*Actualizado: 2026-12-27 23:21 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 169 | 22 | 2 | 53 | $0.00 |
+| 0 | 2 205 | 170 | 22 | 2 | 53 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-27 | short | GTA 6 Actor Forced to Delete Mocap Photo #BobbyMoynihan #CalHampton #Shorts | error_subida | — |
 | 2026-12-27 | short | GTA 6 Proves AI Can Never Replace Devs #AI #GameDev #Shorts | error_subida | — |
 | 2026-12-27 | short | GTA 6 Actor Calls Gaming a Waste of Time #MichaelJaiWhite #VladTV #Shorts | error_subida | — |
 | 2026-12-27 | largo | GTA 6 Origins: How the 1997 Original Changed Gaming Forever | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-20 | short | GTA 6: Every Delay Explained #Delays #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-20 | short | GTA 6: Can It Match San Andreas? #SanAndreas #CJ #Shorts | error_subida | — |
 | 2026-12-20 | short | Ken Levine Praises GTA 6 as Truly Next-Gen #KenLevine #BioShock #Shorts | error_subida | — |
-| 2026-12-20 | short | GTA 6: How to Find the Truffade Thrax #TruffadeThrax #CarLocations #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-27T23:09 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T20:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T18:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T15:40 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-26T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T20:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T17:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-26T15:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 30 escenas (esperaba 32-85) | pollinations: 9 escenas (esperaba 32-85) | gemini: 685 palabras (esperaba 950-2100) | pollinations: 10 escenas (esperaba 32-85)`
