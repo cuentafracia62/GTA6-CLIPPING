@@ -1,6 +1,6 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-27 18:35 UTC*
+*Actualizado: 2026-12-27 18:52 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
-| 2026-12-27 | short | GTA 6: Can AI Ever Replace Real Developers? #GameDev #GamesRadar #Shorts | error_subida | — |
+| 2026-12-27 | short | GTA 6 Actor Calls Gaming a Waste of Time #MichaelJaiWhite #VladTV #Shorts | error_subida | — |
 | 2026-12-27 | largo | GTA 6 Origins: How the 1997 Original Changed Gaming Forever | error_subida | — |
 | 2026-12-27 | short | GTA 6: How Vice City Changed Since 1986 #Leonida #TommyVercetti #Shorts | error_subida | — |
 | 2026-12-26 | short | GTA 6 Hidden Patch Note: Vignette Removal? #Vignette #RockstarGames #Shorts | error_subida | — |
@@ -54,7 +54,7 @@
 
 ## Errores recientes
 
-- 2026-12-27T18:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
+- 2026-12-27T18:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T15:40 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T15:27 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 700 palabras (esperaba 950-2100) | pollinations: 13 escenas (esperaba 32-85) | gemini: 681 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`
 - 2026-12-27T12:59 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
