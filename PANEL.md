@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-26 23:19 UTC*
+*Actualizado: 2026-12-27 01:59 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 165 | 22 | 2 | 53 | $0.00 |
+| 0 | 2 205 | 166 | 22 | 2 | 54 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-27 | short | GTA 6: How Vice City Changed Since 1986 #Leonida #TommyVercetti #Shorts | error_subida | — |
 | 2026-12-26 | short | GTA 6 Hidden Patch Note: Vignette Removal? #Vignette #RockstarGames #Shorts | error_subida | — |
 | 2026-12-26 | short | GTA 6: Doctors Demand Safe Hospitals #Hospitals #Doctors #Shorts | error_subida | — |
 | 2026-12-26 | short | GTA 6 Roleplay Teased by Official SixM Trademark #SixM #FiveM #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-20 | largo | GTA 6 Origins: How the 1997 Original Built the Franchise | error_subida | — |
 | 2026-12-19 | short | Hacker Runs PS2 Games Inside GTA 6? #Emulator #Modding #Shorts | error_subida | — |
 | 2026-12-19 | short | GTA 6: The Entire 12-Year Timeline Explained #Timeline #RockstarGames #Shorts | error_subida | — |
-| 2026-12-19 | short | GTA 6: 3 Wild Facts About the 1997 Original #DMADesign #RaceNChase #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-27T01:46 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T22:57 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T20:15 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-26T17:48 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-26T02:30 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T23:31 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-25T19:49 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-25T16:28 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 693 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85) | gemini: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}} | pollinations: 7 escenas (esperaba 32-85)`
