@@ -8355,5 +8355,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-27-short-game-developers-argue-gta-6-s-handcrafted-detail-a",
+    "fecha": "2026-12-27T21:02:10+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Game developers argue GTA 6's handcrafted detail and artistry serve as the definitive proof that true gaming masterpieces can only be made by humans, not AI.",
+    "tema_clave": "devs-gta6-ultimate-argument-against-ai",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Proves AI Can Never Replace Devs #AI #GameDev #Shorts",
+    "estructura": "three_things",
+    "estilo": "postal_retro",
+    "duracion": 45.5,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

@@ -4104,5 +4104,22 @@
     "fin": "2026-12-27T18:52:11+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20261227-205151-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2026-12-27T20:51:51+00:00",
+    "estado": "ok",
+    "fin": "2026-12-27T20:51:51+00:00"
+  },
+  {
+    "id": "20261227-205151-short",
+    "tipo": "short",
+    "inicio": "2026-12-27T20:51:51+00:00",
+    "estado": "error",
+    "tema": "Game developers argue GTA 6's handcrafted detail and artistry serve as the definitive proof that true gaming masterpieces can only be made by humans, not AI.",
+    "fin": "2026-12-27T21:02:10+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
