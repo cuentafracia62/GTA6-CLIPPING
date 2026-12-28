@@ -8563,5 +8563,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-28-short-gta-6-players-discover-in-game-clues-suggesting-a-",
+    "fecha": "2026-12-28T22:58:55+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 players discover in-game clues suggesting a cut feature that would have allowed characters to rent properties through an Airbnb parody",
+    "tema_clave": "scrapped-airbnb-feature",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "rumor",
+    "titulo_yt": "Did GTA 6 Cut an Airbnb Rental Feature? #CribCrash #Leonida #Shorts",
+    "estructura": "three_things",
+    "estilo": "noche_miami",
+    "duracion": 44.7,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-players-think-airbnb-feature-was-scrapped-after-finding-clues-3439606/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

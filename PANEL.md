@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-28 20:12 UTC*
+*Actualizado: 2026-12-28 22:58 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 172 | 22 | 2 | 53 | $0.00 |
+| 0 | 2 205 | 173 | 22 | 2 | 51 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-28 | short | Did GTA 6 Cut an Airbnb Rental Feature? #CribCrash #Leonida #Shorts | error_subida | — |
 | 2026-12-28 | largo | GTA 6 Miami History: The Canceled GTA 2.5 Revealed | error_subida | — |
 | 2026-12-28 | short | GTA 6: The Full Timeline from 2014 to Release #Timeline #ReleaseDate #Shorts | error_subida | — |
 | 2026-12-27 | short | GTA 6 Actor Forced to Delete Mocap Photo #BobbyMoynihan #CalHampton #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-21 | short | 90% of GTA 6 Players Haven't Finished the Story #Trophies #Achievements #Shorts | error_subida | — |
 | 2026-12-21 | largo | GTA 6 and San Andreas: Why 2004 Still Shapes Modern Gaming | error_subida | — |
 | 2026-12-21 | short | GTA 6: The Full Timeline of Our Wait #Timeline #ReleaseDate #Shorts | error_subida | — |
-| 2026-12-20 | short | GTA 6: Every Delay Explained #Delays #ReleaseDate #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-28T22:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T19:28 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T19:14 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 648 palabras (esperaba 950-2100) | pollinations: 6 escenas (esperaba 32-85) | gemini: 30 escenas (esperaba 32-85) | pollinations: 6 escenas (esperaba 32-85)`
 - 2026-12-28T16:16 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-27T18:38 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T15:40 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-27T15:27 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 700 palabras (esperaba 950-2100) | pollinations: 13 escenas (esperaba 32-85) | gemini: 681 palabras (esperaba 950-2100) | pollinations: 7 escenas (esperaba 32-85)`
-- 2026-12-27T12:59 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
