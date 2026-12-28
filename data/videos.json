@@ -8497,5 +8497,71 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-28-largo-a-former-grand-theft-auto-lead-revealed-that-rocks",
+    "fecha": "2026-12-28T20:12:23+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "A former Grand Theft Auto lead revealed that Rockstar was once developing a canceled 'GTA 2.5' project set in Miami.",
+    "tema_clave": "gta-2-5-miami-canceled",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Miami History: The Canceled GTA 2.5 Revealed",
+    "estructura": null,
+    "estilo": "postal_retro",
+    "duracion": 438.2,
+    "escenas": 41,
+    "clips_reales": 24,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
