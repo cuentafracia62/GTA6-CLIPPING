@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-29 20:31 UTC*
+*Actualizado: 2026-12-29 22:26 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 176 | 22 | 2 | 47 | $0.00 |
+| 0 | 2 205 | 177 | 22 | 2 | 47 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-29 | short | GTA 6 Hit With Likeness Lawsuit Over Boobie Ike #BoobieIke #Lawsuit #Shorts | error_subida | — |
 | 2026-12-29 | short | GTA 6: The Record-Breaking Reveal History #EntertainmentLaunch #PreOrders #Shorts | error_subida | — |
 | 2026-12-29 | short | GTA 6 Timeline: The 12-Year Wait Explained #Timeline #RockstarGames #Shorts | error_subida | — |
 | 2026-12-29 | short | GTA 6 on a Pregnancy Test? The Wild Mod #HardwareMod #PregnancyTest #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-23 | short | GTA 6 Brings Back Niko Bellic: Rockstar Explains Why #NikoBellic #GTA4 #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6 Cut Its Playable Post-Ending Epilogue #RobNelson #RockstarNorth #Shorts | error_subida | — |
 | 2026-12-22 | short | Official GTA 6 Action Figures Reported #Sideshow #Collectibles #Shorts | error_subida | — |
-| 2026-12-22 | short | GTA 6: Why Vice City Is Rockstar's Best Setting #ViceCity #RockstarGames #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-29T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T20:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T16:57 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 779 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 757 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
 - 2026-12-29T16:38 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 755 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 938 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-28T22:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T19:28 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T19:14 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 648 palabras (esperaba 950-2100) | pollinations: 6 escenas (esperaba 32-85) | gemini: 30 escenas (esperaba 32-85) | pollinations: 6 escenas (esperaba 32-85)`
-- 2026-12-28T16:16 · estadisticas · `RefreshError: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

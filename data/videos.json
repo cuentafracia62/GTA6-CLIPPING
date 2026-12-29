@@ -8748,5 +8748,58 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-29-short-an-actor-files-a-lawsuit-against-rockstar-games-al",
+    "fecha": "2026-12-29T22:26:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "An actor files a lawsuit against Rockstar Games alleging unauthorized use of his likeness for the character Boobie Ike in GTA 6.",
+    "tema_clave": "gta-6-boobie-ike-likeness-lawsuit",
+    "categoria": "noticia",
+    "interes_fuentes": 4,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Hit With Likeness Lawsuit Over Boobie Ike #BoobieIke #Lawsuit #Shorts",
+    "estructura": "before_after",
+    "estilo": "neon_atardecer",
+    "duracion": 49.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-actor-sues-rockstar-for-using-his-likeness-3439862/",
+      "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+      "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+      "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
