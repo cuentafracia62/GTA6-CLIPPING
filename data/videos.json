@@ -8901,5 +8901,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-dataminers-and-players-discover-that-rockstar-secr",
+    "fecha": "2026-12-30T20:00:18+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Dataminers and players discover that Rockstar secretly made Jason and Lucia's relationship system harder to maintain in a recent patch",
+    "tema_clave": "gta-6-relationship-system-stealth-nerf",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "rumor",
+    "titulo_yt": "GTA 6: Did Rockstar Secretly Nerf Relationships? #Relationships #PatchNotes #Shorts",
+    "estructura": "fact_check",
+    "estilo": "postal_retro",
+    "duracion": 49.0,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
+      "https://www.ign.com/articles/relationship-level-patch-gta-6"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
