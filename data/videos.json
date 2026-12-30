@@ -8952,5 +8952,56 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-former-gta-developer-obbe-vermeij-revealed-rocksta",
+    "fecha": "2026-12-30T22:31:42+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Former GTA developer Obbe Vermeij revealed Rockstar paid a publicist to stir up controversy against the original GTA to boost sales.",
+    "tema_clave": "rockstar-paid-gta1-outrage-marketing",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "Rockstar Paid $64K for Fake Outrage #ObbeVermeij #RockstarNorth #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 52.9,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gaming/ex-gta-dev-says-rockstar-paid-someone-64k-to-campaign-against-the-game-to-boost-sales-3440323/",
+      "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
