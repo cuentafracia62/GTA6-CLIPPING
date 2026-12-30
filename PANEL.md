@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-30 01:02 UTC*
+*Actualizado: 2026-12-30 03:05 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 178 | 22 | 2 | 47 | $0.00 |
+| 0 | 2 205 | 179 | 22 | 2 | 47 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-30 | short | Modder Builds a Portable Xbox to Play GTA 6 #XboxSeriesS #HandheldMod #Shorts | error_subida | — |
 | 2026-12-30 | short | GTA 6 Hidden Scam Call Center Discovered in Leonida #ScamCenter #LeonidaSecrets #Shorts | error_subida | — |
 | 2026-12-29 | short | GTA 6 Hit With Likeness Lawsuit Over Boobie Ike #BoobieIke #Lawsuit #Shorts | error_subida | — |
 | 2026-12-29 | short | GTA 6: The Record-Breaking Reveal History #EntertainmentLaunch #PreOrders #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-23 | short | GTA 6: Lucia Returns in Real Life #ManniLPerez #TravisScott #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6: Game Developers Call It a Once-in-a-Generation Feat #PeterMolyneux #GameDev #Shorts | error_subida | — |
 | 2026-12-23 | short | GTA 6 Brings Back Niko Bellic: Rockstar Explains Why #NikoBellic #GTA4 #Shorts | error_subida | — |
-| 2026-12-23 | short | GTA 6 Cut Its Playable Post-Ending Epilogue #RobNelson #RockstarNorth #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-30T02:54 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T00:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T20:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-29T03:11 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T00:43 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-28T22:51 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-28T19:28 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`

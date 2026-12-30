@@ -8851,5 +8851,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-30-short-a-console-modder-builds-a-portable-handheld-device",
+    "fecha": "2026-12-30T03:05:24+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "A console modder builds a portable handheld device out of an Xbox Series S capable of running GTA 6 natively.",
+    "tema_clave": "xbox-series-s-gta6-handheld-mod",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "Modder Builds a Portable Xbox to Play GTA 6 #XboxSeriesS #HandheldMod #Shorts",
+    "estructura": "fact_check",
+    "estilo": "grafico_limpio",
+    "duracion": 49.5,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/modder-turns-xbox-series-s-into-handheld-capable-of-playing-gta-6-3439704/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
