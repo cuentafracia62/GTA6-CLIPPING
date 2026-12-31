@@ -9095,5 +9095,123 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-31-largo-gta-6-actor-michael-jai-white-clarifies-his-contro",
+    "fecha": "2026-12-31T17:03:24+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "GTA 6 actor Michael Jai White clarifies his controversial remarks after facing backlash for calling video games a waste of time",
+    "tema_clave": "michael-jai-white-clarifies-gaming-comments",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 Actor Clarifies 'Wasted Time' Gaming Remarks",
+    "estructura": null,
+    "estilo": "noche_miami",
+    "duracion": 404.2,
+    "escenas": 47,
+    "clips_reales": 28,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "https://www.dexerto.com/gta/gta-6-actor-responds-to-backlash-for-calling-gaming-a-waste-of-time-3440437/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "pollinations",
+        "modelo": "openai",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2026-12-31-largo-vice-city-through-the-years-1986-to-leonida",
+    "fecha": "2026-12-31T17:42:18+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Vice City through the years: 1986 to Leonida",
+    "tema_clave": "Vice City through the years: 1986 to Leonida",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "Vice City Through the Years: From 1986 to Leonida",
+    "estructura": null,
+    "estilo": "noche_miami",
+    "duracion": 447.7,
+    "escenas": 48,
+    "clips_reales": 28,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City",
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
