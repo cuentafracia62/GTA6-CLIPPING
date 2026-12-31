@@ -9256,5 +9256,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-31-short-analyst-estimates-suggest-gta-6-has-sold-over-65-m",
+    "fecha": "2026-12-31T22:10:56+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Analyst estimates suggest GTA 6 has sold over 65 million copies since its launch.",
+    "tema_clave": "gta-6-sales-estimate-65m",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Hits 65 Million Sales? #AlineaAnalytics #GTA6Sales #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 48.8,
+    "escenas": 7,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

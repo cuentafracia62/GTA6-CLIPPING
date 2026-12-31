@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-31 20:12 UTC*
+*Actualizado: 2026-12-31 22:10 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 186 | 22 | 2 | 47 | $0.00 |
+| 0 | 2 205 | 187 | 22 | 2 | 47 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-31 | short | GTA 6 Hits 65 Million Sales? #AlineaAnalytics #GTA6Sales #Shorts | error_subida | — |
 | 2026-12-31 | short | GTA 6: The Real Florida Behind Leonida #Leonida #Miami #Shorts | error_subida | — |
 | 2026-12-31 | largo | Vice City Through the Years: From 1986 to Leonida | error_subida | — |
 | 2026-12-31 | largo | GTA 6 Actor Clarifies 'Wasted Time' Gaming Remarks | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-25 | short | GTA 6 Dog Poop Feature Revealed by Rockstar Boss #RobNelson #GamesRadar #Shorts | error_subida | — |
 | 2026-12-25 | largo | GTA 6 Vice City Roots: Why Fans Fell in Love | error_subida | — |
 | 2026-12-25 | short | GTA 6 Christmas Easter Eggs Reported in Leonida #EasterEggs #Christmas #Shorts | error_subida | — |
-| 2026-12-24 | short | How the Original Grand Theft Auto Almost Wasn't Made #RaceNChase #DMADesign #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-31T22:02 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T20:05 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T17:08 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-31T16:31 · largo · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
@@ -63,4 +64,3 @@
 - 2026-12-30T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T16:38 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 636 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 642 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
-- 2026-12-30T16:17 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 755 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 871 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
