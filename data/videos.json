@@ -9045,5 +9045,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2026-12-31-short-gta-6-players-uncover-a-missable-alternate-cutscen",
+    "fecha": "2026-12-31T03:05:15+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "GTA 6 players uncover a missable alternate cutscene featuring a secret character death during a Chapter 3 heist",
+    "tema_clave": "gta6-chapter3-secret-death-cutscene",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Has a Secret Heist Cutscene You Missed #GTA6 #SecretCutscene #Shorts",
+    "estructura": "three_things",
+    "estilo": "grafico_limpio",
+    "duracion": 47.9,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.7-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.6-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
