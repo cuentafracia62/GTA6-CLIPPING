@@ -1,15 +1,16 @@
 # Panel: Leonida Report
 
-*Actualizado: 2026-12-30 22:31 UTC*
+*Actualizado: 2026-12-31 00:42 UTC*
 
 | Suscriptores | Vistas | Creados | Publicados | Programados | Errores 7d | Costo IA mes |
 |---|---|---|---|---|---|---|
-| 0 | 2 205 | 181 | 22 | 2 | 47 | $0.00 |
+| 0 | 2 205 | 182 | 22 | 2 | 47 | $0.00 |
 
 ## Últimos videos
 
 | Fecha | Formato | Título | Estado | Vistas |
 |---|---|---|---|---|
+| 2026-12-31 | short | GTA 6 Origins: 3 Surprising Facts About GTA 1 #GTA1 #DMADesign #Shorts | error_subida | — |
 | 2026-12-30 | short | Rockstar Paid $64K for Fake Outrage #ObbeVermeij #RockstarNorth #Shorts | error_subida | — |
 | 2026-12-30 | short | GTA 6: Did Rockstar Secretly Nerf Relationships? #Relationships #PatchNotes #Shorts | error_subida | — |
 | 2026-12-30 | short | Modder Builds a Portable Xbox to Play GTA 6 #XboxSeriesS #HandheldMod #Shorts | error_subida | — |
@@ -39,7 +40,6 @@
 | 2026-12-24 | short | GTA 6: How Vice City Evolved from 1986 to Leonida #ViceCity #Leonida #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6: Game Devs Praise Revolutionary NPC Detail #GamesRadar #NPCs #Shorts | error_subida | — |
 | 2026-12-24 | short | GTA 6 Actor Receives Death Threats Over Lucia #GTA6Actor #BoobieIke #Shorts | error_subida | — |
-| 2026-12-23 | short | GTA 6: Lucia Returns in Real Life #ManniLPerez #TravisScott #Shorts | error_subida | — |
 
 ## Aprendizajes
 
@@ -54,6 +54,7 @@
 
 ## Errores recientes
 
+- 2026-12-31T00:36 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T19:50 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-30T16:38 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 636 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 642 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
@@ -63,4 +64,3 @@
 - 2026-12-30T00:56 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T22:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
 - 2026-12-29T20:18 · short · `RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})`
-- 2026-12-29T16:57 · largo · `RuntimeError: Ninguna IA pudo responder: gemini: 779 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,000 characters max (about 4,000 tokens), counting messages a | gemini: 757 palabras (esperaba 950-2100) | pollinations: Pollinations 413: {"status":413,"success":false,"error":{"code":"PAYLOAD_TOO_LARGE","message":"Prompt too long for the free Classic API: 16,00`
