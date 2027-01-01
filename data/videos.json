@@ -9306,5 +9306,55 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2027-01-01-short-eurogamer-names-gta-6-its-2026-game-of-the-year-fe",
+    "fecha": "2027-01-01T01:16:17+00:00",
+    "formato": "short",
+    "estado": "error_subida",
+    "tema": "Eurogamer names GTA 6 its 2026 Game of the Year, featuring commentary from industry developers.",
+    "tema_clave": "gta6-eurogamer-goty-2026",
+    "categoria": "noticia",
+    "interes_fuentes": 1,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 Named 2026 Game of the Year by Eurogamer #Eurogamer #GameOfTheYear #Shorts",
+    "estructura": "before_after",
+    "estilo": "noche_miami",
+    "duracion": 52.7,
+    "escenas": 8,
+    "clips_reales": 2,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.5-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]

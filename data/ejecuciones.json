@@ -4450,5 +4450,22 @@
     "fin": "2026-12-31T22:10:56+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20270101-005405-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2027-01-01T00:54:05+00:00",
+    "estado": "ok",
+    "fin": "2027-01-01T00:54:05+00:00"
+  },
+  {
+    "id": "20270101-005405-short",
+    "tipo": "short",
+    "inicio": "2027-01-01T00:54:05+00:00",
+    "estado": "error",
+    "tema": "Eurogamer names GTA 6 its 2026 Game of the Year, featuring commentary from industry developers.",
+    "fin": "2027-01-01T01:16:17+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
 ]
