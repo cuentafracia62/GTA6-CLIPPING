@@ -9359,7 +9359,7 @@
   },
   {
     "id": "2027-01-01-short-why-vice-city-became-a-fan-favorite",
-    "fecha": "2027-01-01T03:08:26+00:00",
+    "fecha": "2027-01-01T22:32:24+00:00",
     "formato": "short",
     "estado": "error_subida",
     "tema": "Why Vice City became a fan favorite",
@@ -9367,11 +9367,11 @@
     "categoria": "historia_saga",
     "interes_fuentes": null,
     "estado_historia": "confirmed",
-    "titulo_yt": "GTA 6: Why Vice City Became Rockstar's Fan Favorite #ViceCity #TommyVercetti #Shorts",
-    "estructura": "three_things",
-    "estilo": "neon_atardecer",
-    "duracion": 46.1,
-    "escenas": 6,
+    "titulo_yt": "Why Fans Obsess Over GTA Vice City #ViceCity #RockstarGames #Shorts",
+    "estructura": "fact_check",
+    "estilo": "noche_miami",
+    "duracion": 51.5,
+    "escenas": 8,
     "clips_reales": 2,
     "musica": "pulso synth generado",
     "verificacion": "solo contra las fuentes del artículo",
@@ -9382,7 +9382,7 @@
     "ia": [
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
@@ -9390,7 +9390,7 @@
       },
       {
         "proveedor": "gemini",
-        "modelo": "gemini-3.6-flash",
+        "modelo": "gemini-3.8-flash",
         "entrada": 0,
         "salida": 0,
         "busquedas": 0,
