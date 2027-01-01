@@ -9398,5 +9398,115 @@
       }
     ],
     "prueba": false
+  },
+  {
+    "id": "2027-01-01-largo-san-andreas-why-it-still-matters",
+    "fecha": "2027-01-01T17:24:00+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "San Andreas: why it still matters",
+    "tema_clave": "San Andreas: why it still matters",
+    "categoria": "historia_saga",
+    "interes_fuentes": null,
+    "estado_historia": "confirmed",
+    "titulo_yt": "GTA 6 World Design: Why San Andreas Still Matters",
+    "estructura": null,
+    "estilo": "neon_atardecer",
+    "duracion": 500.6,
+    "escenas": 48,
+    "clips_reales": 28,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
+  },
+  {
+    "id": "2027-01-01-largo-industry-developers-discuss-how-gta-6-s-emergent-w",
+    "fecha": "2027-01-01T18:01:23+00:00",
+    "formato": "largo",
+    "estado": "error_subida",
+    "tema": "Industry developers discuss how GTA 6's emergent world design and risk-taking mechanics set a benchmark for future open-world games",
+    "tema_clave": "devs-praise-gta6-game-design",
+    "categoria": "noticia",
+    "interes_fuentes": 2,
+    "estado_historia": "reported",
+    "titulo_yt": "GTA 6 World Design: Why Industry Developers Praise Rockstar's Risks",
+    "estructura": null,
+    "estilo": "grafico_limpio",
+    "duracion": 479.1,
+    "escenas": 52,
+    "clips_reales": 31,
+    "musica": "pulso synth generado",
+    "verificacion": "solo contra las fuentes del artículo",
+    "fuentes": [
+      "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+      "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/"
+    ],
+    "costo_usd": 0.0,
+    "ia": [
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      },
+      {
+        "proveedor": "gemini",
+        "modelo": "gemini-3.8-flash",
+        "entrada": 0,
+        "salida": 0,
+        "busquedas": 0,
+        "usd": 0.0
+      }
+    ],
+    "prueba": false
   }
 ]
