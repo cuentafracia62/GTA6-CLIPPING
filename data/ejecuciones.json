@@ -1,16 +1,5 @@
 [
   {
-    "id": "20261119-213152-largo",
-    "tipo": "largo",
-    "inicio": "2026-11-19T21:31:52+00:00",
-    "estado": "ok",
-    "tema": "Rockstar shares the complete GTA 6 map for the first time",
-    "video": "2026-11-19-largo-rockstar-shares-the-complete-gta-6-map-for-the-fir",
-    "estado_video": "creado",
-    "costo_usd": 0.0,
-    "fin": "2026-11-19T21:39:14+00:00"
-  },
-  {
     "id": "20261119-215603-short",
     "tipo": "short",
     "inicio": "2026-11-19T21:56:03+00:00",
@@ -4534,6 +4523,23 @@
     "estado": "error",
     "tema": "Developers share how GTA 6 inspires confidence in game design by trusting players and allowing them to fail",
     "fin": "2027-01-02T01:09:16+00:00",
+    "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+    "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
+  },
+  {
+    "id": "20270102-033820-short_clip",
+    "tipo": "short_clip",
+    "inicio": "2027-01-02T03:38:20+00:00",
+    "estado": "ok",
+    "fin": "2027-01-02T03:38:20+00:00"
+  },
+  {
+    "id": "20270102-033820-short",
+    "tipo": "short",
+    "inicio": "2027-01-02T03:38:20+00:00",
+    "estado": "error",
+    "tema": "A former Rockstar developer revealed he felt no pressure while making GTA 4 due to the massive success of GTA 3.",
+    "fin": "2027-01-02T03:51:32+00:00",
     "error": "RuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
     "traza": "Traceback (most recent call last):\n  File \"/home/runner/work/GTA6-CLIPPING/GTA6-CLIPPING/pipeline/main.py\", line 293, in crear_video\n    raise RuntimeError(f\"No se pudo subir a YouTube: {ultimo}\")\nRuntimeError: No se pudo subir a YouTube: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})\n"
   }
